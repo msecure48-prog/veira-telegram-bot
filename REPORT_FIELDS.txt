@@ -1,9 +1,16 @@
-ساختار کلی گزارش JSON:
-- sessionId / sessionName / startedAt / stoppedAt
-- pages[]: صفحه‌های یکتا با origin/path/title و snapshot
-- tabs[]: تب‌های مشاهده‌شده
-- events[]: click, field_change, form_submit, route_change, dynamic_ui, page_snapshot
-- notes[]: یادداشت‌های دستی کاربر
-- counters: تعداد صفحه، رویداد، تب و رویدادهای حذف‌شده به علت محدودیت حجم
+این فایل مشخصات قدیمی گزارش است.
+نسخه جاری: Baseer Explorer 1.3.0
 
-نکته: مسیر URL فقط origin و pathname است؛ query و fragment حذف می‌شوند.
+مشخصات کامل نسخه جاری در فایل زیر است:
+REPORT_FIELDS_1.3.0.txt
+
+در نسخه 1.3.0 انواع رویداد شامل:
+- click
+- submit_attempt
+- form_submit
+- field_change
+- dynamic_ui
+- route_change
+
+ساختار صفحه شامل فرم‌های استاندارد، فرم‌های سفارشی احتمالی و فرم‌های تخمینی است.
+مقدار تایپ‌شده و انتخاب‌شده کاربر ذخیره نمی‌شود.
