@@ -62,7 +62,7 @@ function rawControls(root=document){
 }
 function isSensitiveField(el){
  const signature=[el?.getAttribute?.("type"),el?.getAttribute?.("name"),el?.id,el?.getAttribute?.("placeholder"),el?.getAttribute?.("autocomplete"),el?.getAttribute?.("aria-label")].join(" ").toLowerCase();
- return /(pass(word)?|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?id|کد.?ملی|card.?number|شماره.?کارت|cvv|cvc|security.?code)/i.test(signature);
+ return /(pass(word)?|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?id|کد.?ملی|card.?number|شماره.?کارت|cvv|cvc|security.?code|mobile|phone|telephone|(^|\\W)tel(\\W|$)|موبایل|تلفن|شماره.?همراه|postal.?code|zip.?code|کد.?پستی|birth.?date|date.?of.?birth|تاریخ.?تولد|address|نشانی|آدرس|email|ایمیل)/i.test(signature);
 }
 function info(el){
  const x={tag:el.tagName.toLowerCase(),type:compact(el.getAttribute("type"),40),name:compact(el.getAttribute("name"),100),
