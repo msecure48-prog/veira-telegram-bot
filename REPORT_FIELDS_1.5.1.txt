@@ -1,0 +1,22 @@
+Baseer Explorer 1.5.1 - Report schema
+=======================================
+
+- schemaVersion: 3
+- version: 1.5.1
+- pages: UI snapshots by tab, frame, origin and path
+- events: click, field_change, submit_attempt, form_submit, route_change and dynamic_ui
+
+Privacy:
+- No entered value or selected value is recorded.
+- Password, identity, contact, OTP, CAPTCHA, payment, address and personal-name fields are sensitive.
+- Editable controls without reliable identifying metadata are fail-closed as sensitive.
+- Empty labels and empty aria-labelledby references do not establish that a field is safe.
+- Generated identifiers such as React _r_... and vpd-numeric IDs are not treated as reliable identity.
+- Static select option labels/values may be included; the user's selected option must never be included.
+
+Field-change events:
+- Only controls with reliable identifying metadata can be considered.
+- Sensitive controls are excluded before an event is emitted.
+
+Important:
+Visible page text, labels, titles and navigation metadata can themselves contain personal or confidential information. Review and sanitize reports before publishing or sharing them.
