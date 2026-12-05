@@ -1,0 +1,10 @@
+Baseer Explorer 1.1.0 report schema
+pages[].snapshot: readyState, viewport, headings, controls, forms,
+possibleCustomForms, navigation, tables.
+controls: tag, type, name, id, label, selector, placeholder, role, required,
+disabled, multiple, valueCaptured=false, options[].
+options: fixed option text/value/disabled/group only; never selected value.
+events: click, field_change (metadata only), form_submit (metadata only),
+route_change, dynamic_ui.
+Privacy: no entered/selected field values, credentials, personal data, cookies,
+tokens, storage, network request bodies, or server responses.
