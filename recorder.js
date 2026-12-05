@@ -72,12 +72,22 @@ function isSensitiveField(el){
  const sensitivePattern=/(pass(word)?|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?((id)|(code))|national[_ -]?code|کد\s*ملی|کدملی|شناسه.?ملی|شماره.?ملی|card.?number|شماره.?کارت|cvv|cvc|security.?code|mobile|phone|telephone|(^|\W)tel(\W|$)|موبایل|تلفن|شماره.?همراه|postal.?code|zip.?code|کد.?پستی|birth.?date|date.?of.?birth|تاریخ.?تولد|address|نشانی|آدرس|email|ایمیل|first.?name|last.?name|full.?name|نام.?خانوادگی|نام|username|user.?id|personnel|پرسنلی|شماره.?کارمند|استان|شهر|محل.?سکونت)/i;
  if(sensitivePattern.test(signature))return true;
  if(/^(checkbox|radio)$/i.test(type))return true;
- const generic=/^(input|field|text|number|email|password|select|textarea|_r_[a-z0-9]+_?|[0-9]+)$/i;
- const meaningful=[name,id,aria,autocomplete].some(v=>String(v).trim()&&!generic.test(String(v).trim()));
+ const generic=/^(input|field|text|number|email|password|select|textarea|_r_[a-z0-9]+_?|vpd-\\d+|[0-9]+)$/i;
+ const meaningful=[name,id,aria,autocomplete,label].some(v=>String(v).trim()&&!generic.test(String(v).trim()));
  const usefulPlaceholder=String(placeholder).trim()&&!/^(مثال|example|وارد کنید|enter|انتخاب کنید)[:： ]*([0-9۰-۹]*)$/i.test(String(placeholder).trim());
- const associatedLabel=!!(el.labels&&el.labels.length)||!!el.closest?.("label")||!!el.getAttribute?.("aria-labelledby");
- if(!meaningful&&!usefulPlaceholder&&!associatedLabel)return true;
+ /* An empty label/aria-labelledby reference is not sufficient evidence that a field is safe. */
+ if(!meaningful&&!usefulPlaceholder)return true;
  return false;
+}
+function hasFieldIdentity(el){
+ if(!el)return false;
+ const name=el.getAttribute?.("name")||"",id=el.id||"";
+ const aria=el.getAttribute?.("aria-label")||"",autocomplete=el.getAttribute?.("autocomplete")||"";
+ const placeholder=el.getAttribute?.("placeholder")||"",label=textLabel(el);
+ const generic=/^(input|field|text|number|email|password|select|textarea|_r_[a-z0-9]+_?|vpd-\\d+|[0-9]+)$/i;
+ const meaningful=[name,id,aria,autocomplete,label].some(v=>String(v).trim()&&!generic.test(String(v).trim()));
+ const usefulPlaceholder=String(placeholder).trim()&&!/^(مثال|example|وارد کنید|enter|انتخاب کنید)[:： ]*([0-9۰-۹]*)$/i.test(String(placeholder).trim());
+ return meaningful||!!usefulPlaceholder;
 }
 function info(el){
  const x={tag:el.tagName.toLowerCase(),type:compact(el.getAttribute("type"),40),name:compact(el.getAttribute("name"),100),
