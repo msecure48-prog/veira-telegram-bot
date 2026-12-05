@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Baseer Explorer",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "مستندساز محلی و آفلاین ساختار رابط کاربری سامانه بصیر",
   "permissions": [
     "storage",
