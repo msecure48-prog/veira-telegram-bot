@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Baseer Explorer",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "مستندساز محلی و آفلاین ساختار رابط کاربری سامانه بصیر",
   "permissions": ["storage", "tabs", "<all_urls>"],
   "browser_specific_settings": {"gecko": {"id": "baseer-explorer@local", "strict_min_version": "100.0"}},
