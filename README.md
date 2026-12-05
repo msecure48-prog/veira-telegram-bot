@@ -1,1 +1,0 @@
-# veira-telegram-bot
