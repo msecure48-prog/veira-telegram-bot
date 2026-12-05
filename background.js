@@ -1,8 +1,8 @@
-/* Baseer Explorer 1.2.0 - serialized storage transactions */
+/* Baseer Explorer 1.3.0 - serialized storage transactions */
 "use strict";
 const KEY="bx_session_v1", MAX_EVENTS=10000, MAX_PAGES=500;
 let queue=Promise.resolve();
-const empty=()=>({schemaVersion:2,tool:"Baseer Explorer",version:"1.2.0",sessionId:null,sessionName:"",status:"idle",startedAt:null,stoppedAt:null,updatedAt:null,pages:[],tabs:[],events:[],notes:[],counters:{events:0,pages:0,tabs:0,droppedEvents:0}});
+const empty=()=>({schemaVersion:2,tool:"Baseer Explorer",version:"1.3.0",sessionId:null,sessionName:"",status:"idle",startedAt:null,stoppedAt:null,updatedAt:null,pages:[],tabs:[],events:[],notes:[],counters:{events:0,pages:0,tabs:0,droppedEvents:0}});
 async function read(){const d=await browser.storage.local.get(KEY);return d[KEY]||empty();}
 function transact(fn){const job=queue.then(async()=>{const s=await read();const result=await fn(s);s.updatedAt=new Date().toISOString();await browser.storage.local.set({[KEY]:s});return result;});queue=job.catch(()=>{});return job;}
 function urlParts(raw){try{const u=new URL(raw);if(!/^https?:$/.test(u.protocol))return null;return {origin:u.origin,path:u.pathname};}catch(_){return null;}}
@@ -28,7 +28,13 @@ browser.runtime.onMessage.addListener((m,sender)=>{
  if(m.type==="BX_PAUSE"||m.type==="BX_STOP")return transact(s=>{if(s.status!=="idle"){s.status="paused";s.stoppedAt=new Date().toISOString();}return {ok:true};});
  if(m.type==="BX_CLEAR")return transact(s=>{Object.assign(s,empty());return {ok:true};});
  if(m.type==="BX_NOTE")return transact(s=>{const value=String(m.text||"").trim();if(value)s.notes.push({at:new Date().toISOString(),text:value.slice(0,500),tabId:sender.tab?.id??null});return {ok:!!value};});
- if(m.type==="BX_EVENT")return transact(s=>{
+ if(m.type==="BX_EVENT"){
+  /* Ignore cross-origin iframe events by default; same-origin application frames remain supported. */
+  if(Number.isInteger(sender.frameId)&&sender.frameId>0){
+   const tabUrl=urlParts(sender.tab?.url||""),frameUrl=urlParts(sender.url||"");
+   if(tabUrl&&frameUrl&&tabUrl.origin!==frameUrl.origin)return Promise.resolve({ok:false,ignored:"cross_origin_frame"});
+  }
+  return transact(s=>{
   if(s.status!=="recording")return {ok:false,paused:true};
   const e={...(m.event||{}),receivedAt:new Date().toISOString(),tabId:sender.tab?.id??null,frameId:Number.isInteger(sender.frameId)?sender.frameId:0};
   const frame=urlParts(sender.url||"");if(frame){e.frameOrigin=frame.origin;e.framePath=frame.path;}
@@ -40,6 +46,7 @@ browser.runtime.onMessage.addListener((m,sender)=>{
    s.counters.pages=s.pages.length;
   }else{s.events.push(e);if(s.events.length>MAX_EVENTS){const n=s.events.length-MAX_EVENTS;s.events.splice(0,n);s.counters.droppedEvents+=n;}}
   s.counters.events=s.events.length;return {ok:true};
- });
+  });
+ }
  return Promise.resolve({ok:false,error:"unknown_message"});
 });
