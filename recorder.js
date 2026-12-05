@@ -45,7 +45,7 @@ function options(el){
  if(el.tagName!=="SELECT")return undefined;
  return [...el.options].slice(0,150).map(o=>({text:compact(o.text,120),value:compact(o.value,120),disabled:!!o.disabled,group:compact(o.parentElement?.tagName==="OPTGROUP"?o.parentElement.label:"",80)}));
 }
-const CONTROL_SELECTOR="input,textarea,select,button,[role=button],[role=tab],[role=menuitem],[role=option],[role=combobox]";
+const CONTROL_SELECTOR='input,textarea,select,button,[role=button],[role=tab],[role=menuitem],[role=option],[role=combobox],[role=textbox],[contenteditable="true"]';
 function rawControls(root=document){
  const found=[],seen=new Set();
  const walk=node=>{
@@ -76,7 +76,7 @@ function formLabel(root){
  return compact(heading?.innerText||heading?.textContent||"",160);
 }
 function fieldControls(root){
- return rawControls(root).filter(el=>/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)||el.getAttribute("role")==="combobox").slice(0,120);
+ return rawControls(root).filter(el=>/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)||["combobox","textbox"].includes(el.getAttribute("role"))||el.isContentEditable).slice(0,120);
 }
 function submitControls(root){
  return rawControls(root).filter(isSubmitter).slice(0,30).map(info);
@@ -177,7 +177,7 @@ function sendFieldChange(el,source){
  send({type:"field_change",at:stamp(),source,...pathOf(location.href),field:info(el)});
 }
 document.addEventListener("input",ev=>{
- const el=ev.target;if(!el||!/^(INPUT|TEXTAREA)$/.test(el.tagName)||ev.isComposing)return;
+ const el=ev.target;if(!el||(!/^(INPUT|TEXTAREA)$/.test(el.tagName)&&!el.isContentEditable&&el.getAttribute("role")!=="textbox")||ev.isComposing)return;
  const type=(el.getAttribute("type")||"text").toLowerCase();
  if(["hidden","file","button","submit","reset","password"].includes(type))return;
  const old=pendingInputs.get(el);if(old)clearTimeout(old);
@@ -190,6 +190,15 @@ document.addEventListener("change",ev=>{
  if(pending){clearTimeout(pending);pendingInputs.delete(el);sendFieldChange(el,"input+change");return;}
  if(Date.now()-(lastFieldEvent.get(el)||0)<900)return;
  sendFieldChange(el,"change");
+},true);
+document.addEventListener("keydown",ev=>{
+ if(ev.key!=="Enter"||ev.repeat)return;
+ const el=ev.target;if(!el||el.tagName!=="INPUT")return;
+ const type=(el.getAttribute("type")||"text").toLowerCase();
+ if(["hidden","file","button","submit","reset","password","checkbox","radio"].includes(type))return;
+ const form=formContext(el);if(form.kind==="unresolved")return;
+ send({type:"submit_attempt",source:"keyboard_enter",at:stamp(),...pathOf(location.href),
+  selector:selector(el),label:"ارسال با کلید Enter",submitter:null,form});
 },true);
 document.addEventListener("submit",ev=>{
  const f=ev.target;if(f?.tagName!=="FORM")return;
