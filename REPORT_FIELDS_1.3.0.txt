@@ -1,0 +1,45 @@
+Baseer Explorer 1.3.0 - Report schema
+=======================================
+
+Session
+- version: 1.3.0
+- pages: snapshots keyed by tabId + frameId + origin + path
+- events: timestamped interaction and navigation records
+
+Page snapshot
+- readyState, viewport, headings
+- controls: metadata only; valueCaptured is always false
+- forms: native HTML forms
+- possibleCustomForms: groups inferred from role/form, fieldset, data-form,
+  data-testid and form-like class containers
+- inferredForms: likely custom forms associated with submit-like controls
+- navigation, tables
+
+Form descriptor
+- kind: html_form | possible_custom_form | inferred_form_container | dialog_form_group
+- selector, label, fieldCount
+- fields: control metadata, never entered values
+- controls: supported controls in the group
+- submitters: buttons recognized as submit/continue/save/send/confirm/payment etc.
+
+Events
+- click: ordinary clickable element metadata
+- submit_attempt: a submit-like button was clicked; includes submitter and associated form context
+- form_submit: native HTML submit event; includes form descriptor and submitter when available
+- field_change: one logical interaction; input/change are debounced and deduplicated
+- dynamic_ui: visible dialog/menu/listbox metadata; updated when its controls change
+- route_change: SPA/history navigation
+- page_snapshot is stored in pages, not in events
+
+Privacy
+- No entered text, selected value, password, OTP, cookies, tokens, local/session storage,
+  network requests/responses or form body is collected.
+- Static SELECT option definitions (option text/value/disabled/group) may be recorded.
+- Cross-origin iframe events are ignored by default; same-origin frames may be recorded.
+- Visible labels and page text can still contain personal or financial information.
+  Review reports before uploading them to a public repository.
+
+Interpretation
+- submit_attempt means a likely submit action was clicked; it does not prove success.
+- form_submit means the browser emitted a native submit event.
+- Inferred form grouping is heuristic and requires validation on each application.
