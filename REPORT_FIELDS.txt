@@ -1,0 +1,9 @@
+ساختار کلی گزارش JSON:
+- sessionId / sessionName / startedAt / stoppedAt
+- pages[]: صفحه‌های یکتا با origin/path/title و snapshot
+- tabs[]: تب‌های مشاهده‌شده
+- events[]: click, field_change, form_submit, route_change, dynamic_ui, page_snapshot
+- notes[]: یادداشت‌های دستی کاربر
+- counters: تعداد صفحه، رویداد، تب و رویدادهای حذف‌شده به علت محدودیت حجم
+
+نکته: مسیر URL فقط origin و pathname است؛ query و fragment حذف می‌شوند.

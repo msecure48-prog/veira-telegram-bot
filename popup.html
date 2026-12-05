@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{font:13px Tahoma,Arial;width:350px;margin:0;padding:14px;background:#f3f6fa;color:#1c2e40}
+h2{font-size:17px;margin:0 0 5px;color:#173d62}.sub{font-size:11px;color:#64778a;line-height:1.8}
+.status{padding:10px;border-radius:9px;background:#e5edf6;margin:12px 0;font-weight:bold}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+.stat{background:white;border:1px solid #dce4ee;border-radius:8px;padding:8px;text-align:center}
+.stat b{display:block;font-size:17px;color:#1d5b88}.stat span{font-size:10px;color:#667}
+input,textarea{width:100%;border:1px solid #ccd7e3;border-radius:7px;padding:9px;font:12px Tahoma;margin:5px 0}
+textarea{resize:vertical;min-height:48px}
+button{width:100%;padding:10px;margin:4px 0;border:0;border-radius:7px;font:bold 12px Tahoma;cursor:pointer;background:#245b87;color:white}
+button.alt{background:#52677b}button.warn{background:#9b4848}button:disabled{opacity:.45;cursor:default}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+small{display:block;color:#637386;font-size:10px;line-height:1.8;margin-top:8px}
+</style></head><body>
+<h2>Baseer Explorer</h2><div class="sub">مستندساز محلی رابط کاربری | نسخه ۱.۰.۰</div>
+<div id="status" class="status">در حال خواندن وضعیت...</div>
+<div class="stats"><div class="stat"><b id="pages">0</b><span>صفحه</span></div><div class="stat"><b id="events">0</b><span>رویداد</span></div><div class="stat"><b id="tabs">0</b><span>تب</span></div></div>
+<label>نام جلسه</label><input id="sessionName" placeholder="مثلاً بررسی بخش برنامه‌های بازدید">
+<div class="grid"><button id="start">شروع / ادامه ثبت</button><button id="pause" class="alt">توقف موقت</button></div>
+<label>یادداشت مرحله (اختیاری)</label><textarea id="note" placeholder="مثلاً: این صفحه مربوط به انتخاب یگان بازدیدشونده است"></textarea>
+<button id="addNote" class="alt">ثبت یادداشت در گزارش</button>
+<div class="grid"><button id="json">خروجی JSON</button><button id="html" class="alt">گزارش HTML</button></div>
+<div class="grid"><button id="txt" class="alt">گزارش متنی</button><button id="clear" class="warn">پاک‌کردن جلسه</button></div>
+<small>مقادیر فیلدها، رمزها، کوکی‌ها، توکن‌ها، متن کامل صفحات و بدنه درخواست‌ها ضبط نمی‌شوند. برای مستندسازی از داده آزمایشی و مجاز استفاده کن.</small>
+<script src="popup.js"></script></body></html>
