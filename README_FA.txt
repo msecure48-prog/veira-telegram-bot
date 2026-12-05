@@ -1,15 +1,15 @@
 راهنمای جاری Baseer Explorer
 =============================
-نسخه جاری: 1.4.1
+نسخه جاری: 1.5.0
 
 راهنمای کامل:
-README_1.4.1_FA.txt
+README_1.5.0_FA.txt
 
 چک‌لیست آزمون:
-TEST_CHECKLIST_1.4.1_FA.txt
+TEST_CHECKLIST_1.5.0_FA.txt
 
 ساختار گزارش:
-REPORT_FIELDS_1.4.1.txt
+REPORT_FIELDS_1.5.0.txt
 
 نصب:
 1. ZIP شاخه main را استخراج کنید.
