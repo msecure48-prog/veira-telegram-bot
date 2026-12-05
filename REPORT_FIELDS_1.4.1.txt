@@ -1,0 +1,44 @@
+Baseer Explorer 1.4.1 - Report schema
+=======================================
+
+Session
+- version: 1.4.1
+- schemaVersion: 3
+- pages: snapshots keyed by tabId + frameId + origin + path
+- events: timestamped interaction and navigation records
+
+Page snapshot
+- headings, viewport, readyState
+- controls: visible control metadata; valueCaptured=false
+- forms: native HTML forms
+- possibleCustomForms: bounded candidate groups based on form-like containers
+- inferredForms: likely custom forms associated with submit-like controls
+- navigation: links/buttons and destination paths
+- tables: captions, headers and dimensions
+
+Privacy classification
+- Sensitive classification considers type, name, id, placeholder, autocomplete,
+  aria-label, title, aria-labelledby and associated visible label text.
+- password, tel and email inputs are always excluded from field_change events.
+- national ID/code, identity-document numbers, phone, email, OTP, CAPTCHA,
+  payment-card, address, birth-date and name fields are classified as sensitive.
+- Inputs without reliable identifying metadata are excluded from field_change events.
+- valueCaptured remains false; no entered or selected values are read.
+
+Events
+- click: ordinary click metadata
+- submit_attempt: native submit button or explicit action button within a form region
+- form_submit: native browser submit event
+- field_change: debounced field interaction; sensitive or unidentified fields excluded
+- dynamic_ui: visible menus/dialogs and their controls and interactive items
+- route_change: SPA/history navigation
+
+Privacy and interpretation
+- No entered text, selected value, editable content, password, OTP, cookies, tokens,
+  local/session storage, network requests/responses or form body is collected.
+- Static SELECT option definitions may be recorded; selected option is not read.
+- Cross-origin iframe events are excluded by default.
+- Visible labels and page titles may still contain personal information.
+- sensitive is a heuristic classification, not a guarantee of detecting every field.
+- submit_attempt does not prove that the server accepted or completed an operation.
+- Custom form grouping is heuristic and requires real-browser validation.
