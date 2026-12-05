@@ -1,7 +1,7 @@
 /* Baseer Explorer 1.5.0 - visible UI structure only; never reads entered values or network data. */
 (()=>{"use strict";
 if(window.__BASEER_EXPLORER_150__)return;
-window.__BASEER_EXPLORER_141__=true;
+window.__BASEER_EXPLORER_150__=true;
 
 /* Cross-origin frames are intentionally excluded to avoid collecting third-party trackers. */
 try{if(window!==window.top&&location.origin!==window.top.location.origin)return;}catch(_){return;}
@@ -72,7 +72,7 @@ function isSensitiveField(el){
  if(/^(checkbox|radio)$/i.test(type))return true;
  const editable=/^(INPUT|TEXTAREA|SELECT)$/.test(tag)||el.isContentEditable||["textbox","combobox"].includes(el.getAttribute?.("role"));
  if(!editable)return false;
- const generic=/^(input|field|text|number|email|password|select|textarea|_r_[a-z0-9]+|[0-9]+)$/i;
+ const generic=/^(input|field|text|number|email|password|select|textarea|_r_[a-z0-9]+_?|[0-9]+)$/i;
  const meaningful=[name,id,aria,autocomplete].some(v=>String(v).trim()&&!generic.test(String(v).trim()));
  const usefulPlaceholder=String(placeholder).trim()&&!/^(مثال|example|وارد کنید|enter|انتخاب کنید)[:： ]*([0-9۰-۹]*)$/i.test(String(placeholder).trim());
  const associatedLabel=!!(el.labels&&el.labels.length)||!!el.closest?.("label")||!!el.getAttribute?.("aria-labelledby");
