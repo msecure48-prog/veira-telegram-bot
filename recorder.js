@@ -63,6 +63,8 @@ function rawControls(root=document){
 function isSensitiveField(el){
  if(!el)return false;
  const tag=el.tagName||"",type=(el.getAttribute?.("type")||"").toLowerCase();
+ const editable=/^(INPUT|TEXTAREA|SELECT)$/.test(tag)||el.isContentEditable||["textbox","combobox"].includes(el.getAttribute?.("role"));
+ if(!editable)return false;
  const name=el.getAttribute?.("name")||"",id=el.id||"",placeholder=el.getAttribute?.("placeholder")||"";
  const autocomplete=el.getAttribute?.("autocomplete")||"",aria=el.getAttribute?.("aria-label")||"";
  const label=textLabel(el);
@@ -70,8 +72,6 @@ function isSensitiveField(el){
  const sensitivePattern=/(pass(word)?|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?((id)|(code))|national[_ -]?code|کد\s*ملی|کدملی|شناسه.?ملی|شماره.?ملی|card.?number|شماره.?کارت|cvv|cvc|security.?code|mobile|phone|telephone|(^|\W)tel(\W|$)|موبایل|تلفن|شماره.?همراه|postal.?code|zip.?code|کد.?پستی|birth.?date|date.?of.?birth|تاریخ.?تولد|address|نشانی|آدرس|email|ایمیل|first.?name|last.?name|full.?name|نام.?خانوادگی|نام|username|user.?id|personnel|پرسنلی|شماره.?کارمند|استان|شهر|محل.?سکونت)/i;
  if(sensitivePattern.test(signature))return true;
  if(/^(checkbox|radio)$/i.test(type))return true;
- const editable=/^(INPUT|TEXTAREA|SELECT)$/.test(tag)||el.isContentEditable||["textbox","combobox"].includes(el.getAttribute?.("role"));
- if(!editable)return false;
  const generic=/^(input|field|text|number|email|password|select|textarea|_r_[a-z0-9]+_?|[0-9]+)$/i;
  const meaningful=[name,id,aria,autocomplete].some(v=>String(v).trim()&&!generic.test(String(v).trim()));
  const usefulPlaceholder=String(placeholder).trim()&&!/^(مثال|example|وارد کنید|enter|انتخاب کنید)[:： ]*([0-9۰-۹]*)$/i.test(String(placeholder).trim());
