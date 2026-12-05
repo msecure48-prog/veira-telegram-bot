@@ -1,7 +1,7 @@
-/* Baseer Explorer 1.3.0 - visible UI structure only; never reads entered values or network data. */
+/* Baseer Explorer 1.4.0 - visible UI structure only; never reads entered values or network data. */
 (()=>{"use strict";
-if(window.__BASEER_EXPLORER_130__)return;
-window.__BASEER_EXPLORER_130__=true;
+if(window.__BASEER_EXPLORER_140__)return;
+window.__BASEER_EXPLORER_140__=true;
 
 /* Cross-origin frames are intentionally excluded to avoid collecting third-party trackers. */
 try{if(window!==window.top&&location.origin!==window.top.location.origin)return;}catch(_){return;}
@@ -45,7 +45,7 @@ function options(el){
  if(el.tagName!=="SELECT")return undefined;
  return [...el.options].slice(0,150).map(o=>({text:compact(o.text,120),value:compact(o.value,120),disabled:!!o.disabled,group:compact(o.parentElement?.tagName==="OPTGROUP"?o.parentElement.label:"",80)}));
 }
-const CONTROL_SELECTOR='input,textarea,select,button,[role=button],[role=tab],[role=menuitem],[role=option],[role=combobox],[role=textbox],[contenteditable="true"]';
+const CONTROL_SELECTOR='input,textarea,select,button,a[href],[role=button],[role=tab],[role=menuitem],[role=option],[role=combobox],[role=textbox],[contenteditable="true"]';
 function rawControls(root=document){
  const found=[],seen=new Set();
  const walk=node=>{
@@ -60,10 +60,15 @@ function rawControls(root=document){
  };
  walk(root);return found;
 }
+function isSensitiveField(el){
+ const signature=[el?.getAttribute?.("type"),el?.getAttribute?.("name"),el?.id,el?.getAttribute?.("placeholder"),el?.getAttribute?.("autocomplete"),el?.getAttribute?.("aria-label")].join(" ").toLowerCase();
+ return /(pass(word)?|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?id|کد.?ملی|card.?number|شماره.?کارت|cvv|cvc|security.?code)/i.test(signature);
+}
 function info(el){
  const x={tag:el.tagName.toLowerCase(),type:compact(el.getAttribute("type"),40),name:compact(el.getAttribute("name"),100),
  id:compact(el.id,100),label:textLabel(el),selector:selector(el),placeholder:compact(el.getAttribute("placeholder"),120),
- role:compact(el.getAttribute("role"),50),required:!!el.required,disabled:!!el.disabled,multiple:!!el.multiple,valueCaptured:false};
+ role:compact(el.getAttribute("role"),50),required:!!el.required,disabled:!!el.disabled,multiple:!!el.multiple,
+ sensitive:isSensitiveField(el),valueCaptured:false};
  const o=options(el);if(o)x.options=o;
  const native=el.form||el.closest?.("form");if(native)x.formSelector=selector(native);
  return x;
@@ -84,10 +89,15 @@ function submitControls(root){
 function isSubmitter(el){
  if(!el||!el.tagName)return false;
  const type=(el.getAttribute("type")||"").toLowerCase();
- if(type==="submit"||el.getAttribute("form")&&type==="submit")return true;
+ if(type==="submit")return true;
  if(!/^(BUTTON|INPUT)$/.test(el.tagName)&&el.getAttribute("role")!=="button")return false;
- const label=[textLabel(el),el.getAttribute("aria-label"),el.getAttribute("title")].join(" ").toLowerCase();
- return /(ثبت|ارسال|ذخیره|ادامه|تأیید|تایید|پرداخت|خرید|ورود|تکمیل|جستجو|نهایی|submit|continue|confirm|save|send|checkout|login|search)/i.test(label);
+ if(el.closest("nav,header,[role=navigation],[role=menu],[role=menubar],[role=tablist],footer"))return false;
+ const label=compact([textLabel(el),el.getAttribute("aria-label"),el.getAttribute("title")].filter(Boolean).join(" "),100).toLowerCase();
+ if(!/^(ثبت|ثبت نام|ثبت‌نام|ارسال|ذخیره|ادامه|تأیید|تایید|پرداخت|تکمیل|نهایی|submit|continue|confirm|save|send|checkout)$/i.test(label))return false;
+ const region=el.closest("form,[role=form],fieldset,[data-form],[data-testid*=form i],[class*=form i]");
+ if(!region)return false;
+ const fields=fieldControls(region);
+ return fields.length>=1&&fields.length<=30;
 }
 function describeForm(root,kind){
  const fields=fieldControls(root);
@@ -97,8 +107,9 @@ function nearestCustomForm(el){
  let n=el;
  for(let depth=0;n&&n.parentElement&&depth<9;depth++,n=n.parentElement){
   if(/^(BODY|HTML)$/.test(n.tagName))break;
-  const fields=fieldControls(n);
-  if(fields.length>=2&&fields.length<=80&&rawControls(n).length<=100)return n;
+  if(n.closest("nav,header,[role=navigation],[role=menu],footer"))continue;
+  const fields=fieldControls(n),all=rawControls(n);
+  if(fields.length>=2&&fields.length<=20&&all.length<=50&&fields.length/all.length>=0.25)return n;
  }
  return null;
 }
@@ -112,12 +123,12 @@ function formContext(el){
  return {kind:"unresolved",selector:selector(el),label:"",fieldCount:0,fields:[],controls:[],submitters:[info(el)]};
 }
 function customFormGroups(){
- const candidates=[...document.querySelectorAll('[role="form"],fieldset,[data-form],[data-testid*="form" i],[class*="form" i]')].slice(0,160);
+ const candidates=[...document.querySelectorAll('[role="form"],fieldset,[data-form],[data-testid*="form" i],[class*="form" i]')].filter(n=>!n.closest("nav,header,[role=navigation],[role=menu],footer")).slice(0,160);
  const result=[],signatures=new Set();
  for(const root of candidates){
   if(/^(BODY|HTML)$/.test(root.tagName))continue;
   const fields=fieldControls(root);
-  if(fields.length<2||fields.length>80||rawControls(root).length>100)continue;
+  if(fields.length<2||fields.length>20||rawControls(root).length>50||fields.length/rawControls(root).length<0.25)continue;
   const signature=fields.map(selector).sort().join("|");
   if(!signature||signatures.has(signature))continue;
   signatures.add(signature);
@@ -179,13 +190,13 @@ function sendFieldChange(el,source){
 document.addEventListener("input",ev=>{
  const el=ev.target;if(!el||(!/^(INPUT|TEXTAREA)$/.test(el.tagName)&&!el.isContentEditable&&el.getAttribute("role")!=="textbox")||ev.isComposing)return;
  const type=(el.getAttribute("type")||"text").toLowerCase();
- if(["hidden","file","button","submit","reset","password"].includes(type))return;
+ if(["hidden","file","button","submit","reset","password"].includes(type)||isSensitiveField(el))return;
  const old=pendingInputs.get(el);if(old)clearTimeout(old);
  const timer=setTimeout(()=>{pendingInputs.delete(el);sendFieldChange(el,"input");},650);
  pendingInputs.set(el,timer);
 },true);
 document.addEventListener("change",ev=>{
- const el=ev.target;if(!el||!/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName))return;
+ const el=ev.target;if(!el||!/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)||isSensitiveField(el))return;
  const pending=pendingInputs.get(el);
  if(pending){clearTimeout(pending);pendingInputs.delete(el);sendFieldChange(el,"input+change");return;}
  if(Date.now()-(lastFieldEvent.get(el)||0)<900)return;
@@ -210,13 +221,19 @@ document.addEventListener("submit",ev=>{
 
 let timer=null;
 function scan(){
- const boxes=[...document.querySelectorAll('[role=dialog],dialog,[aria-modal=true],.modal,[role=listbox],[role=menu],[role=tree],.dropdown-menu,[role=alertdialog]')].slice(0,80);
+ const boxes=[...document.querySelectorAll('[role=dialog],dialog,[aria-modal=true],.modal,[role=listbox],[role=menu],[role=tree],[role=menubar],[aria-expanded=true],[data-state=open],.dropdown-menu,[role=alertdialog],nav')].filter(el=>el.getClientRects().length>0).slice(0,100);
  for(const el of boxes){
-  const found=controls(el),signature=JSON.stringify({label:formLabel(el)||textLabel(el),controls:found});
-  if(el.__bx130Sig===signature)continue;
-  el.__bx130Sig=signature;
+  const found=controls(el);
+  const items=[...el.querySelectorAll('a[href],button,[role=menuitem],[role=option],[role=tab],[role=button]')].slice(0,150).map(x=>({
+   label:textLabel(x),tag:x.tagName.toLowerCase(),role:compact(x.getAttribute("role"),40),selector:selector(x),
+   hrefPath:x.href?pathOf(x.href).path:"",disabled:!!x.disabled
+  }));
+  const signature=JSON.stringify({label:formLabel(el)||textLabel(el),controls:found,items});
+  if(el.__bx140Sig===signature)continue;
+  el.__bx140Sig=signature;
   send({type:"dynamic_ui",at:stamp(),...pathOf(location.href),selector:selector(el),role:compact(el.getAttribute("role"),50),
-   label:formLabel(el)||textLabel(el),controls:found,forms:fieldControls(el).length>=2?[describeForm(el,"dialog_form_group")]:[]});
+   label:formLabel(el)||textLabel(el),controls:found,items,
+   forms:fieldControls(el).length>=2?[describeForm(el,"dialog_form_group")]:[]});
  }
 }
 try{
@@ -242,5 +259,5 @@ let last=location.href;
 const route=()=>{if(last!==location.href){last=location.href;send({type:"route_change",at:stamp(),...pathOf(location.href)});setTimeout(()=>snapshot("route_change"),500);}};
 for(const m of ["pushState","replaceState"]){try{const old=history[m];history[m]=function(){const r=old.apply(this,arguments);setTimeout(route,0);return r;};}catch(_){}}
 addEventListener("popstate",route);addEventListener("hashchange",route);
-snapshot("initial_load");setTimeout(()=>{scan();snapshot("settled_after_load");},1300);
+snapshot("initial_load");setTimeout(()=>{scan();snapshot("settled_after_load");},1400);
 })();
