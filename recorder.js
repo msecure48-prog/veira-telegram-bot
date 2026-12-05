@@ -1,6 +1,6 @@
-/* Baseer Explorer 1.4.1 - visible UI structure only; never reads entered values or network data. */
+/* Baseer Explorer 1.5.0 - visible UI structure only; never reads entered values or network data. */
 (()=>{"use strict";
-if(window.__BASEER_EXPLORER_141__)return;
+if(window.__BASEER_EXPLORER_150__)return;
 window.__BASEER_EXPLORER_141__=true;
 
 /* Cross-origin frames are intentionally excluded to avoid collecting third-party trackers. */
