@@ -1,7 +1,7 @@
-/* Baseer Explorer 1.4.0 - visible UI structure only; never reads entered values or network data. */
+/* Baseer Explorer 1.4.1 - visible UI structure only; never reads entered values or network data. */
 (()=>{"use strict";
-if(window.__BASEER_EXPLORER_140__)return;
-window.__BASEER_EXPLORER_140__=true;
+if(window.__BASEER_EXPLORER_141__)return;
+window.__BASEER_EXPLORER_141__=true;
 
 /* Cross-origin frames are intentionally excluded to avoid collecting third-party trackers. */
 try{if(window!==window.top&&location.origin!==window.top.location.origin)return;}catch(_){return;}
@@ -61,8 +61,19 @@ function rawControls(root=document){
  walk(root);return found;
 }
 function isSensitiveField(el){
- const signature=[el?.getAttribute?.("type"),el?.getAttribute?.("name"),el?.id,el?.getAttribute?.("placeholder"),el?.getAttribute?.("autocomplete"),el?.getAttribute?.("aria-label")].join(" ").toLowerCase();
- return /(pass(word)?|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?id|کد.?ملی|card.?number|شماره.?کارت|cvv|cvc|security.?code|mobile|phone|telephone|(^|\\W)tel(\\W|$)|موبایل|تلفن|شماره.?همراه|postal.?code|zip.?code|کد.?پستی|birth.?date|date.?of.?birth|تاریخ.?تولد|address|نشانی|آدرس|email|ایمیل)/i.test(signature);
+ const type=String(el?.getAttribute?.("type")||"").toLowerCase();
+ const signature=[
+  type,el?.getAttribute?.("name"),el?.id,el?.getAttribute?.("placeholder"),
+  el?.getAttribute?.("autocomplete"),el?.getAttribute?.("aria-label"),
+  el?.getAttribute?.("title"),el?.getAttribute?.("aria-labelledby"),textLabel(el)
+ ].filter(Boolean).join(" ").toLowerCase();
+ const pattern=/(password|passwd|passcode|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?id|national.?code|nationalcode|کد.?ملی|identity.?number|identifier.?num|شماره.?شناسنامه|سریال.?شناسنامه|card.?number|شماره.?کارت|cvv|cvc|security.?code|mobile|phone|telephone|موبایل|تلفن|شماره.?همراه|postal.?code|zip.?code|کد.?پستی|birth.?date|date.?of.?birth|تاریخ.?تولد|address|نشانی|آدرس|email|ایمیل|first.?name|last.?name|full.?name|نام.?خانوادگی|نام)/i;
+ return type==="password"||type==="tel"||type==="email"||pattern.test(signature);
+}
+function hasFieldIdentity(el){
+ return !!(el?.getAttribute?.("name")||el?.id||el?.getAttribute?.("placeholder")||
+  el?.getAttribute?.("aria-label")||el?.getAttribute?.("aria-labelledby")||
+  el?.getAttribute?.("title")||textLabel(el));
 }
 function info(el){
  const x={tag:el.tagName.toLowerCase(),type:compact(el.getAttribute("type"),40),name:compact(el.getAttribute("name"),100),
@@ -179,6 +190,8 @@ document.addEventListener("click",ev=>{
   target:compact(el.getAttribute("target"),30),actionHint:compact(el.getAttribute("data-action")||el.getAttribute("ng-click"),120)};
  if(submitIntent){event.type="submit_attempt";event.submitter=info(el);event.form=formContext(el);}
  send(event);
+ /* Some menus render after the click handler's first paint; inspect both settled states. */
+ setTimeout(scan,180);setTimeout(scan,650);
 },true);
 
 /* One logical field-change event per interaction, even when input is followed by change. */
@@ -190,13 +203,13 @@ function sendFieldChange(el,source){
 document.addEventListener("input",ev=>{
  const el=ev.target;if(!el||(!/^(INPUT|TEXTAREA)$/.test(el.tagName)&&!el.isContentEditable&&el.getAttribute("role")!=="textbox")||ev.isComposing)return;
  const type=(el.getAttribute("type")||"text").toLowerCase();
- if(["hidden","file","button","submit","reset","password"].includes(type)||isSensitiveField(el))return;
+ if(["hidden","file","button","submit","reset","password"].includes(type)||isSensitiveField(el)||!hasFieldIdentity(el))return;
  const old=pendingInputs.get(el);if(old)clearTimeout(old);
  const timer=setTimeout(()=>{pendingInputs.delete(el);sendFieldChange(el,"input");},650);
  pendingInputs.set(el,timer);
 },true);
 document.addEventListener("change",ev=>{
- const el=ev.target;if(!el||!/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)||isSensitiveField(el))return;
+ const el=ev.target;if(!el||!/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)||isSensitiveField(el)||!hasFieldIdentity(el))return;
  const pending=pendingInputs.get(el);
  if(pending){clearTimeout(pending);pendingInputs.delete(el);sendFieldChange(el,"input+change");return;}
  if(Date.now()-(lastFieldEvent.get(el)||0)<900)return;
@@ -221,7 +234,10 @@ document.addEventListener("submit",ev=>{
 
 let timer=null;
 function scan(){
- const boxes=[...document.querySelectorAll('[role=dialog],dialog,[aria-modal=true],.modal,[role=listbox],[role=menu],[role=tree],[role=menubar],[aria-expanded=true],[data-state=open],.dropdown-menu,[role=alertdialog],nav')].filter(el=>el.getClientRects().length>0).slice(0,100);
+ const boxes=[...document.querySelectorAll('[role=dialog],dialog,[aria-modal=true],.modal,[role=listbox],[role=menu],[role=tree],[role=menubar],[role=tablist],[aria-expanded=true],[data-state=open],.dropdown-menu,.dropdown,.submenu,.user-menu-bar,.responsive-menu,.menu-content,[class*="dropdown"],[class*="submenu"],[class*="user-menu"],[class*="responsive-menu"],[role=alertdialog],nav')].filter(el=>{
+  const style=getComputedStyle(el);
+  return style.display!=="none"&&style.visibility!=="hidden"&&el.getClientRects().length>0;
+ }).slice(0,120);
  for(const el of boxes){
   const found=controls(el);
   const items=[...el.querySelectorAll('a[href],button,[role=menuitem],[role=option],[role=tab],[role=button]')].slice(0,150).map(x=>({
