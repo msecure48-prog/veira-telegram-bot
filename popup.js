@@ -1,46 +1,18 @@
-const $=id=>document.getElementById(id);
-let current=null;
-async function refresh(){
-  current=await browser.runtime.sendMessage({type:"BX_GET_STATE"});
-  $("status").textContent=({idle:"جلسه‌ای فعال نیست",recording:"● ثبت مستندات فعال است",paused:"■ ثبت متوقف شده؛ گزارش محفوظ است"})[current.status]||current.status;
-  $("pages").textContent=current.counters?.pages||current.pages?.length||0;
-  $("events").textContent=current.counters?.events||current.events?.length||0;
-  $("tabs").textContent=current.counters?.tabs||current.tabs?.length||0;
-  $("sessionName").value=current.sessionName||$("sessionName").value;
-}
-function download(name,content,type){
-  const blob=new Blob([content],{type}); const url=URL.createObjectURL(blob);
-  const a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
-  setTimeout(()=>URL.revokeObjectURL(url),5000);
-}
+"use strict";
+const $=id=>document.getElementById(id);let current=null;
+async function refresh(){current=await browser.runtime.sendMessage({type:"BX_GET_STATE"});$("status").textContent=({idle:"جلسه‌ای فعال نیست",recording:"● ثبت مستندات فعال است",paused:"■ ثبت متوقف شده؛ گزارش محفوظ است"})[current.status]||current.status;$("pages").textContent=current.pages?.length||0;$("events").textContent=current.events?.length||0;$("tabs").textContent=current.tabs?.length||0;$("sessionName").value=current.sessionName||$("sessionName").value;}
+function download(name,content,type){const b=new Blob([content],{type});const u=URL.createObjectURL(b);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);}
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const json=x=>esc(JSON.stringify(x,null,2));
 $("start").onclick=async()=>{await browser.runtime.sendMessage({type:"BX_START",name:$("sessionName").value});await refresh();};
 $("pause").onclick=async()=>{await browser.runtime.sendMessage({type:"BX_PAUSE"});await refresh();};
-$("addNote").onclick=async()=>{const v=$("note").value.trim();if(!v)return;await browser.runtime.sendMessage({type:"BX_NOTE",text:v});$("note").value="";await refresh();};
-$("clear").onclick=async()=>{if(confirm("تمام صفحات، رویدادها و یادداشت‌های این جلسه پاک شوند؟")){await browser.runtime.sendMessage({type:"BX_CLEAR"});await refresh();}};
-$("json").onclick=async()=>{await refresh();download("BaseerExplorer-session.json",JSON.stringify(current,null,2),"application/json;charset=utf-8");};
-$("txt").onclick=async()=>{
- await refresh();
- const lines=["گزارش Baseer Explorer 1.0.0","نام جلسه: "+current.sessionName,"شناسه: "+current.sessionId,
- "وضعیت: "+current.status,"شروع: "+current.startedAt,"توقف: "+(current.stoppedAt||"—"),
- `صفحه‌ها: ${current.pages.length} | رویدادها: ${current.events.length} | تب‌ها: ${current.tabs.length}`,"",
- "فهرست صفحات:",...current.pages.map((p,i)=>`${i+1}. ${p.title} | ${p.origin}${p.path}`),
- "","یادداشت‌ها:",...current.notes.map(n=>"- "+n.text),"","رویدادها:",
- ...current.events.map((e,i)=>`${i+1}. ${e.type} | ${e.origin||""}${e.path||""} | ${e.label||e.selector||e.reason||""}`)];
- download("BaseerExplorer-session.txt",lines.join("\n"),"text/plain;charset=utf-8");
-};
-$("html").onclick=async()=>{
- await refresh();
- const pageRows=current.pages.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(p.title)}</td><td>${esc(p.origin+p.path)}</td><td>${esc(p.snapshot?.controls?.length||0)}</td></tr>`).join("");
- const eventRows=current.events.map((e,i)=>`<tr><td>${i+1}</td><td>${esc(e.type)}</td><td>${esc((e.origin||"")+(e.path||""))}</td><td>${esc(e.label||e.selector||e.reason||"")}</td></tr>`).join("");
- const noteRows=current.notes.map(n=>`<li>${esc(n.text)}</li>`).join("");
- const html=`<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><title>گزارش Baseer Explorer</title>
- <style>body{font:13px Tahoma;line-height:2;margin:28px;color:#20364b}table{border-collapse:collapse;width:100%;margin-bottom:24px}td,th{border:1px solid #ccd5df;padding:7px;text-align:right;vertical-align:top}th{background:#e9f0f7}h1,h2{color:#1d527e}</style>
- <h1>گزارش مستندسازی Baseer Explorer</h1><p>جلسه: ${esc(current.sessionName)} | شناسه: ${esc(current.sessionId)}</p>
- <p>آغاز: ${esc(current.startedAt)} | پایان/توقف: ${esc(current.stoppedAt||"—")}</p>
- <h2>صفحه‌های شناسایی‌شده</h2><table><tr><th>#</th><th>عنوان</th><th>مسیر</th><th>تعداد کنترل‌ها</th></tr>${pageRows}</table>
- <h2>یادداشت‌ها</h2><ul>${noteRows}</ul>
- <h2>رویدادها</h2><table><tr><th>#</th><th>نوع</th><th>مسیر</th><th>عنصر / توضیح</th></tr>${eventRows}</table></html>`;
- download("BaseerExplorer-session.html",html,"text/html;charset=utf-8");
-};
+$("addNote").onclick=async()=>{const v=$("note").value.trim();if(v){await browser.runtime.sendMessage({type:"BX_NOTE",text:v});$("note").value="";await refresh();}};
+$("clear").onclick=async()=>{if(confirm("تمام اطلاعات این جلسه پاک شوند؟ ابتدا خروجی بگیر.")){await browser.runtime.sendMessage({type:"BX_CLEAR"});await refresh();}};
+$("json").onclick=async()=>{await refresh();download("BaseerExplorer-1.1-session.json",JSON.stringify(current,null,2),"application/json;charset=utf-8");};
+$("txt").onclick=async()=>{await refresh();const L=["گزارش Baseer Explorer 1.1.0","جلسه: "+current.sessionName,"شناسه: "+current.sessionId,"شروع: "+current.startedAt,"توقف: "+(current.stoppedAt||"—"),"صفحه‌ها: "+current.pages.length,"رویدادها: "+current.events.length,"","صفحات:"];current.pages.forEach((p,i)=>{L.push((i+1)+". "+p.title+" | "+p.origin+p.path);L.push("   کنترل‌ها: "+(p.snapshot?.controls?.length||0)+" | فرم‌ها: "+(p.snapshot?.forms?.length||0)+" | گروه‌های احتمالی: "+(p.snapshot?.possibleCustomForms?.length||0));(p.snapshot?.controls||[]).forEach(c=>L.push("   - "+c.tag+" / "+c.type+" | "+c.label+" | "+c.selector));});L.push("","یادداشت‌ها:",...current.notes.map(n=>"- "+n.text),"","رویدادها:",...current.events.map((e,i)=>(i+1)+". "+e.type+" | "+(e.origin||"")+(e.path||"")+" | "+(e.label||e.field?.label||e.selector||"")));download("BaseerExplorer-1.1-session.txt",L.join("\n"),"text/plain;charset=utf-8");};
+$("html").onclick=async()=>{await refresh();const sections=current.pages.map((p,i)=>{const s=p.snapshot||{};const rows=(s.controls||[]).map(c=>"<tr><td>"+esc(c.tag)+"</td><td>"+esc(c.type)+"</td><td>"+esc(c.label)+"</td><td>"+esc(c.id)+"</td><td>"+esc(c.name)+"</td><td><code>"+esc(c.selector)+"</code></td><td>"+esc(c.placeholder)+"</td><td>"+(c.required?"بله":"خیر")+"</td><td>"+(c.options||[]).map(o=>esc(o.text)+" ["+esc(o.value)+"]").join("<br>")+"</td></tr>").join("");const forms=(s.forms||[]).concat(s.possibleCustomForms||[]).map(f=>"<details><summary>"+esc(f.kind)+" | "+esc(f.selector)+" | "+(f.fields?.length||0)+" فیلد</summary><pre>"+json(f.fields||[])+"</pre></details>").join("");const nav=(s.navigation||[]).map(n=>"<details><summary>منو: "+esc(n.label)+" ("+(n.items?.length||0)+")</summary><pre>"+json(n.items||[])+"</pre></details>").join("");return "<section><h2>"+(i+1)+". "+esc(p.title)+"</h2><p>"+esc(p.origin+p.path)+"</p><p>وضعیت بارگذاری: "+esc(s.readyState)+" | کنترل: "+(s.controls?.length||0)+" | فرم: "+(s.forms?.length||0)+" | جدول: "+(s.tables?.length||0)+"</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody>"+rows+"</tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3>"+forms+"<h3>منوها و پیمایش</h3>"+nav+"<h3>جدول‌ها و سرستون‌ها</h3><pre>"+json(s.tables||[])+"</pre></section>";}).join("");
+const events=current.events.map((e,i)=>"<tr><td>"+(i+1)+"</td><td>"+esc(e.type)+"</td><td>"+esc((e.origin||"")+(e.path||""))+"</td><td>"+esc(e.label||e.field?.label||e.selector||"")+"</td><td><pre>"+json(e)+"</pre></td></tr>").join("");
+const notes=current.notes.map(n=>"<li>"+esc(n.text)+"</li>").join("");
+const html="<!doctype html><html lang='fa' dir='rtl'><meta charset='utf-8'><title>Baseer Explorer 1.1 Report</title><style>body{font:13px Tahoma;line-height:2;margin:25px;color:#20364b}section{border-top:2px solid #789;margin-top:30px;padding-top:15px}table{border-collapse:collapse;width:100%;margin:12px 0 24px}td,th{border:1px solid #ccd5df;padding:6px;text-align:right;vertical-align:top;max-width:280px;overflow-wrap:anywhere}th{background:#e9f0f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:8px;max-height:360px;overflow:auto}code{font-size:11px}details{margin:8px;padding:8px;background:#f4f6f8}.filter{padding:8px;width:100%;margin:8px 0}</style><h1>گزارش مستندسازی Baseer Explorer 1.1.0</h1><p>جلسه: "+esc(current.sessionName)+" | شناسه: "+esc(current.sessionId)+"</p><p>شروع: "+esc(current.startedAt)+" | توقف: "+esc(current.stoppedAt||"—")+"</p><p>صفحات: "+current.pages.length+" | رویدادها: "+current.events.length+" | تب‌ها: "+current.tabs.length+"</p><h2>یادداشت‌ها</h2><ul>"+notes+"</ul>"+sections+"<h2>رویدادهای ثبت‌شده</h2><table><tr><th>#</th><th>نوع</th><th>مسیر</th><th>عنصر</th><th>جزئیات</th></tr>"+events+"</table><script>function filterRows(i){let q=i.value.toLowerCase(),t=i.nextElementSibling;for(let r of t.querySelectorAll('tbody tr'))r.style.display=r.innerText.toLowerCase().includes(q)?'':'none';}</script></html>";
+download("BaseerExplorer-1.1-report.html",html,"text/html;charset=utf-8");};
 refresh();
