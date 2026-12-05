@@ -37,7 +37,7 @@ function textLabel(el){
  if(/^(checkbox|radio)$/i.test(el.type||""))parentText=el.parentElement?.innerText||"";
  const raw=aria||title||labelled||associated||wrapping||parentText||
   el.getAttribute("placeholder")||
-  ((el.tagName==="INPUT"||el.tagName==="TEXTAREA"||el.tagName==="SELECT")?"":el.innerText||el.textContent)||
+  ((el.tagName==="INPUT"||el.tagName==="TEXTAREA"||el.tagName==="SELECT"||el.isContentEditable||el.getAttribute("role")==="textbox")?"":el.innerText||el.textContent)||
   el.getAttribute("name")||el.id;
  return compact(raw,180);
 }
