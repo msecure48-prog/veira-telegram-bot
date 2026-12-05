@@ -206,7 +206,7 @@ document.addEventListener("keydown",ev=>{
  if(ev.key!=="Enter"||ev.repeat)return;
  const el=ev.target;if(!el||el.tagName!=="INPUT")return;
  const type=(el.getAttribute("type")||"text").toLowerCase();
- if(["hidden","file","button","submit","reset","password","checkbox","radio"].includes(type))return;
+ if(["hidden","file","button","submit","reset","password","checkbox","radio"].includes(type)||isSensitiveField(el))return;
  const form=formContext(el);if(form.kind==="unresolved")return;
  send({type:"submit_attempt",source:"keyboard_enter",at:stamp(),...pathOf(location.href),
   selector:selector(el),label:"ارسال با کلید Enter",submitter:null,form});
