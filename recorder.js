@@ -93,7 +93,7 @@ function isSubmitter(el){
  if(type==="submit")return true;
  if(!/^(BUTTON|INPUT)$/.test(el.tagName)&&el.getAttribute("role")!=="button")return false;
  const label=compact([textLabel(el),el.getAttribute("aria-label"),el.getAttribute("title")].filter(Boolean).join(" "),100).toLowerCase();
- if(!/^(ثبت|ثبت نام|ثبت‌نام|ارسال|ذخیره|ادامه|تأیید|تایید|پرداخت|تکمیل|نهایی|submit|continue|confirm|save|send|checkout)$/i.test(label))return false;
+ if(!/(^|\\s)(ثبت|ثبت نام|ثبت‌نام|ارسال|ذخیره|ادامه|تأیید|تایید|پرداخت|تکمیل|نهایی|ورود|جستجو|submit|continue|confirm|save|send|checkout|login|search)(\\s|$)/i.test(label))return false;
  const region=el.closest("form,[role=form],fieldset,[data-form],[data-testid*=form i],[class*=form i]");
  if(!region)return false;
  const fields=fieldControls(region);
