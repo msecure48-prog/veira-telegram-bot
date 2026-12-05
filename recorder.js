@@ -88,10 +88,10 @@ function submitControls(root){
 }
 function isSubmitter(el){
  if(!el||!el.tagName)return false;
+ if(el.closest("nav,header,[role=navigation],[role=menu],[role=menubar],[role=tablist],footer"))return false;
  const type=(el.getAttribute("type")||"").toLowerCase();
  if(type==="submit")return true;
  if(!/^(BUTTON|INPUT)$/.test(el.tagName)&&el.getAttribute("role")!=="button")return false;
- if(el.closest("nav,header,[role=navigation],[role=menu],[role=menubar],[role=tablist],footer"))return false;
  const label=compact([textLabel(el),el.getAttribute("aria-label"),el.getAttribute("title")].filter(Boolean).join(" "),100).toLowerCase();
  if(!/^(ثبت|ثبت نام|ثبت‌نام|ارسال|ذخیره|ادامه|تأیید|تایید|پرداخت|تکمیل|نهایی|submit|continue|confirm|save|send|checkout)$/i.test(label))return false;
  const region=el.closest("form,[role=form],fieldset,[data-form],[data-testid*=form i],[class*=form i]");
