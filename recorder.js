@@ -45,7 +45,22 @@ let timer=null;function scan(){
  const boxes=[...document.querySelectorAll('[role=dialog],dialog,[aria-modal=true],.modal,[role=listbox],[role=menu],[role=tree],.dropdown-menu')].slice(0,60);
  for(const el of boxes){const found=controls(el),signature=JSON.stringify({label:textLabel(el),controls:found});if(el.__bx120Sig===signature)continue;el.__bx120Sig=signature;send({type:"dynamic_ui",at:stamp(),...pathOf(location.href),selector:selector(el),role:compact(el.getAttribute("role"),50),label:textLabel(el),controls:found});}
 }
-try{new MutationObserver(()=>{clearTimeout(timer);timer=setTimeout(()=>{scan();snapshot("dom_updated");},1200);}).observe(document.documentElement,{childList:true,subtree:true});}catch(_){}
+try{
+ const observer=new MutationObserver(()=>{clearTimeout(timer);timer=setTimeout(()=>{observeOpenShadows();scan();snapshot("dom_updated");},1200);});
+ const observedRoots=new WeakSet();
+ function observeOpenShadows(root=document){
+  if(!root||!root.querySelectorAll)return;
+  for(const el of root.querySelectorAll("*")){
+   if(el.shadowRoot&&!observedRoots.has(el.shadowRoot)){
+    observedRoots.add(el.shadowRoot);
+    observer.observe(el.shadowRoot,{childList:true,subtree:true});
+    observeOpenShadows(el.shadowRoot);
+   }
+  }
+ }
+ observer.observe(document.documentElement,{childList:true,subtree:true});
+ observeOpenShadows();
+}catch(_){}
 let last=location.href;const route=()=>{if(last!==location.href){last=location.href;send({type:"route_change",at:stamp(),...pathOf(location.href)});setTimeout(()=>snapshot("route_change"),500);}};for(const m of ["pushState","replaceState"]){try{const old=history[m];history[m]=function(){const r=old.apply(this,arguments);setTimeout(route,0);return r;};}catch(_){}}
 addEventListener("popstate",route);addEventListener("hashchange",route);
 snapshot("initial_load");setTimeout(()=>{scan();snapshot("settled_after_load");},1300);
