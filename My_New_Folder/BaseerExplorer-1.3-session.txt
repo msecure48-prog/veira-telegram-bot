@@ -1,0 +1,126 @@
+گزارش Baseer Explorer 1.3.0
+جلسه: مستندسازی سامانه
+شناسه: BX-20261205173638
+شروع: 2026-12-05T17:36:38.456Z
+توقف: 2026-12-05T17:38:56.324Z
+صفحه‌ها: 8
+رویدادها: 47
+
+صفحات:
+1. سامانه فروش خودرو | سایپا | https://saipa.iranecar.com/public/home
+   کنترل‌ها: 6 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 0 | فرم‌های تخمینی: 0
+   - button /  | ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج | #header_menu_button
+   - button / button | بستن | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(1)
+   - button / button | راهنمای خرید | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(2)
+   - button / button | انتخاب خودرو | #home_circ_button_oggXo
+   - button / button | انتخاب خودرو | #home_circ_button_RXPmR
+   - button / button | بستن | section.container > div.modal-container.hide:nth-of-type(3) > div.modal-box.large-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer > button.btn.ripple
+2. سامانه فروش خودرو | سایپا | https://saipa.iranecar.com/purchase/circulation/RXPmR
+   کنترل‌ها: 3 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 0 | فرم‌های تخمینی: 0
+   - button /  | ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج | #header_menu_button
+   - button / button | بستن | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(1)
+   - button / button | راهنمای خرید | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(2)
+3. سامانه فروش خودرو | سایپا | https://saipa.iranecar.com/auth/signin
+   کنترل‌ها: 8 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 1 | فرم‌های تخمینی: 2
+   فرم: possible_custom_form | html > body > div > div.auth-container > div.sign-container.container > div.auth-items:nth-of-type(1) > div.signin-form:nth-of-type(2) | فیلد: 3 | دکمه ارسال: 3
+   فرم: inferred_form_container | html > body > div > div.auth-container | فیلد: 3 | دکمه ارسال: 5
+   فرم: custom_form | html > body > div > div.auth-container > div.sign-container.container > div.auth-items:nth-of-type(1) > div.signin-form:nth-of-type(2) | فیلد: 3 | دکمه ارسال: 3
+   - button /  | ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج | #header_menu_button
+   - button / button | بستن | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(1)
+   - button / button | راهنمای خرید | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(2)
+   - input / tel | login_national_Code | #login_national_Code
+   - input / password | login_password | #login_password
+   - input / text | تصویر امنیتی را وارد نمایید | #login_captcha_input
+   - button / button | ورود | #login_submit_button
+   - button /  | X | body > div > div.auth-container > div.sign-container.container > div.snackbar-wrapper.top:nth-of-type(3) > div.action-button-container:nth-of-type(2) > button
+4. سامانه فروش خودرو | سایپا | https://saipa.iranecar.com/auth/signup
+   کنترل‌ها: 13 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 1 | فرم‌های تخمینی: 2
+   فرم: possible_custom_form | html > body > div > div.auth-container > div.sign-container.container > div.auth-items:nth-of-type(2) > div.signup-form:nth-of-type(2) | فیلد: 8 | دکمه ارسال: 1
+   فرم: inferred_form_container | html > body > div > div.auth-container | فیلد: 8 | دکمه ارسال: 3
+   فرم: custom_form | html > body > div > div.auth-container > div.sign-container.container > div.auth-items:nth-of-type(2) > div.signup-form:nth-of-type(2) | فیلد: 8 | دکمه ارسال: 1
+   - button /  | ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج | #header_menu_button
+   - button / button | بستن | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(1)
+   - button / button | راهنمای خرید | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(2)
+   - button /  | X | body > div > div.auth-container > div.sign-container.container > div.snackbar-wrapper.show:nth-of-type(1) > div.action-button-container:nth-of-type(2) > button
+   - input / text | signup_useFirstName | #signup_useFirstName
+   - input / text | signup_useLastName | #signup_useLastName
+   - input / tel | signup_national_code | #signup_national_code
+   - input / text | signup_mobile | #signup_mobile
+   - input / email | signup_email | #signup_email
+   - input / text | signup_pass_input | #signup_pass_input
+   - input / text | signup_repass_input | #signup_repass_input
+   - input / text | تصویر امنیتی را وارد نمایید | #signup_captcha_input
+   - button / button | ثبت نام | #signup_submit_Button
+5. سامانه فروش خودرو | سایپا | https://saipa.iranecar.com/auth/forget-password
+   کنترل‌ها: 8 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 1 | فرم‌های تخمینی: 2
+   فرم: possible_custom_form | body > div > div.auth-container > div.sign-container.container > div.auth-items:nth-of-type(1) > div:nth-of-type(2) > div.signin-form | فیلد: 2 | دکمه ارسال: 1
+   فرم: inferred_form_container | html > body > div > div.auth-container | فیلد: 2 | دکمه ارسال: 3
+   فرم: custom_form | body > div > div.auth-container > div.sign-container.container > div.auth-items:nth-of-type(1) > div:nth-of-type(2) > div.signin-form | فیلد: 2 | دکمه ارسال: 1
+   - button /  | ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج | #header_menu_button
+   - button / button | بستن | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(1)
+   - button / button | راهنمای خرید | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(2)
+   - input / tel | کد تایید پیامک شده را وارد کنید | #forget_verify_code
+   - input / text | تصویر امنیتی را وارد نمایید | #forget_verify_code_captcha
+   - button / button | بررسی کد | #forget_verify_submit_button
+   - button /  | X | div.sign-container.container > div.auth-items:nth-of-type(1) > div:nth-of-type(2) > div.signin-form > div.snackbar-wrapper.top:nth-of-type(3) > div.action-button-container:nth-of-type(2) > button
+   - button /  | X | body > div > div.auth-container > div.sign-container.container > div.snackbar-wrapper.top:nth-of-type(3) > div.action-button-container:nth-of-type(2) > button
+6. signin2-Dq5_AIVv.png (WEBP Image, 532 × 431 pixels) | https://saipa.iranecar.com/assets/signin2-Dq5_AIVv.png
+   کنترل‌ها: 0 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 0 | فرم‌های تخمینی: 0
+7. signin2-Dq5_AIVv.png (WEBP Image, 532 × 431 pixels) | https://saipa.iranecar.com/assets/signin2-Dq5_AIVv.png
+   کنترل‌ها: 0 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 0 | فرم‌های تخمینی: 0
+8. وب سايت رسمي شركت سايپا - صفحه اصلي | https://www.saipacorp.com/
+   کنترل‌ها: 3 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 0 | فرم‌های تخمینی: 0
+   - button / button | Toggle navigation | div.wrapper > div.navbar-wrapper:nth-of-type(1) > div.container > div.navbar.navbar-default > div.container.MainMenuContainer:nth-of-type(3) > div.navbar-header.pull-right:nth-of-type(1) > button.navbar-toggle.pull-right
+   - input / checkbox | اطلاعيه هاي فروش ويژه سايپا | #collapsible-3
+   - input / checkbox | مناقصه ها و مزايده ها | #collapsible-1
+
+یادداشت‌ها:
+
+رویدادها:
+1. click | https://saipa.iranecar.com/public/home | انتخاب خودرو
+2. submit_attempt | https://saipa.iranecar.com/purchase/circulation/RXPmR | ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج
+3. click | https://saipa.iranecar.com/auth/signin | ثبت نام
+4. click | https://saipa.iranecar.com/auth/signup | ورود
+5. click | https://saipa.iranecar.com/auth/signin | کلمه عبور خود را فراموش کرده اید؟
+6. field_change | https://saipa.iranecar.com/auth/forget-password | forget_national_code
+7. field_change | https://saipa.iranecar.com/auth/forget-password | forget_mobile
+8. field_change | https://saipa.iranecar.com/auth/forget-password | تصویر امنیتی را وارد نمایید
+9. submit_attempt | https://saipa.iranecar.com/auth/forget-password | ارسال کد تائید
+10. route_change | https://saipa.iranecar.com/auth/signin | 
+11. route_change | https://saipa.iranecar.com/auth/signup | 
+12. route_change | https://saipa.iranecar.com/auth/signin | 
+13. route_change | https://saipa.iranecar.com/purchase/circulation/RXPmR | 
+14. click | https://saipa.iranecar.com/purchase/circulation/RXPmR | وب سایت گروه خودرو سازی سایپا
+15. submit_attempt | https://saipa.iranecar.com/purchase/circulation/RXPmR | ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج
+16. click | https://saipa.iranecar.com/auth/signin | ثبت نام
+17. field_change | https://saipa.iranecar.com/auth/signup | signup_useFirstName
+18. dynamic_ui | https://www.saipacorp.com/ | سياستها و استراتژي ها|شركت هاي زيرمجموعه|تاريخچه|مديران ارشد|مسئولیت های اجتماعی|
+19. dynamic_ui | https://www.saipacorp.com/ | مركز تحقيقات و نوآوري|فرآیند توسعه محصول و طراحی|فناوری‌های پیشرفته خودرویی|
+20. dynamic_ui | https://www.saipacorp.com/ | محصولات در حال تولید|محصولات وارداتی|محصولات پایان تولید یافته|
+21. dynamic_ui | https://www.saipacorp.com/ | div.container > div.navbar.navbar-default > div.container.MainMenuContainer:nth-of-type(3) > div.navbar-collapse.collapse:nth-of-type(2) > div.nav.navbar-nav > li:nth-of-type(4) > div.dropdown-menu.mega-dropdown-menu
+22. dynamic_ui | https://www.saipacorp.com/ | div.container > div.navbar.navbar-default > div.container.MainMenuContainer:nth-of-type(3) > div.navbar-collapse.collapse:nth-of-type(2) > div.nav.navbar-nav > li:nth-of-type(6) > div.dropdown-menu.mega-dropdown-menu
+23. dynamic_ui | https://www.saipacorp.com/ | تماس با شركت|پرسش و پاسخ|درخواست بازديد از گروه خودروسازي سايپا|
+24. dynamic_ui | https://www.saipacorp.com/ | English Arabic Persian
+25. field_change | https://saipa.iranecar.com/auth/signup | signup_useLastName
+26. field_change | https://saipa.iranecar.com/auth/signup | signup_national_code
+27. field_change | https://saipa.iranecar.com/auth/signup | signup_national_code
+28. field_change | https://saipa.iranecar.com/auth/signup | signup_national_code
+29. field_change | https://saipa.iranecar.com/auth/signup | signup_mobile
+30. field_change | https://saipa.iranecar.com/auth/signup | signup_email
+31. field_change | https://saipa.iranecar.com/auth/signup | signup_email
+32. field_change | https://saipa.iranecar.com/auth/signup | signup_email
+33. field_change | https://saipa.iranecar.com/auth/signup | signup_email
+34. field_change | https://saipa.iranecar.com/auth/signup | signup_email
+35. field_change | https://saipa.iranecar.com/auth/signup | signup_pass_input
+36. field_change | https://saipa.iranecar.com/auth/signup | signup_repass_input
+37. field_change | https://saipa.iranecar.com/auth/signup | تصویر امنیتی را وارد نمایید
+38. field_change | https://saipa.iranecar.com/auth/signup | تصویر امنیتی را وارد نمایید
+39. submit_attempt | https://saipa.iranecar.com/auth/signup | ثبت نام
+40. click | https://saipa.iranecar.com/auth/signup | ورود
+41. click | https://saipa.iranecar.com/auth/signin | کلمه عبور خود را فراموش کرده اید؟
+42. field_change | https://saipa.iranecar.com/auth/forget-password | forget_national_code
+43. field_change | https://saipa.iranecar.com/auth/forget-password | forget_mobile
+44. field_change | https://saipa.iranecar.com/auth/forget-password | forget_mobile
+45. field_change | https://saipa.iranecar.com/auth/forget-password | تصویر امنیتی را وارد نمایید
+46. field_change | https://saipa.iranecar.com/auth/forget-password | تصویر امنیتی را وارد نمایید
+47. submit_attempt | https://saipa.iranecar.com/auth/forget-password | ارسال کد تائید

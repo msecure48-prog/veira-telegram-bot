@@ -1,0 +1,2719 @@
+<!doctype html><html lang='fa' dir='rtl'><meta charset='utf-8'><title>Baseer Explorer 1.2 Report</title><style>body{font:13px Tahoma;line-height:2;margin:25px;color:#20364b}section{border-top:2px solid #789;margin-top:30px;padding-top:15px}table{border-collapse:collapse;width:100%;margin:12px 0 24px}td,th{border:1px solid #ccd5df;padding:6px;text-align:right;vertical-align:top;max-width:280px;overflow-wrap:anywhere}th{background:#e9f0f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f8;padding:8px;max-height:360px;overflow:auto}code{font-size:11px}details{margin:8px;padding:8px;background:#f4f6f8}.filter{padding:8px;width:100%;margin:8px 0}</style><h1>گزارش مستندسازی Baseer Explorer 1.3.0</h1><p>جلسه: مستندسازی سامانه | شناسه: BX-20261205173638</p><p>شروع: 2026-12-05T17:36:38.456Z | توقف: 2026-12-05T17:38:56.324Z</p><p>صفحات: 8 | رویدادها: 47 | تب‌ها: 3</p><h2>یادداشت‌ها</h2><ul></ul><section><h2>1. سامانه فروش خودرو | سایپا</h2><p>https://saipa.iranecar.com/public/home | تب: 9 | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 6 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody><tr><td>button</td><td></td><td>ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج</td><td>header_menu_button</td><td></td><td><code>#header_menu_button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>بستن</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>راهنمای خرید</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>انتخاب خودرو</td><td>home_circ_button_oggXo</td><td></td><td><code>#home_circ_button_oggXo</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>انتخاب خودرو</td><td>home_circ_button_RXPmR</td><td></td><td><code>#home_circ_button_RXPmR</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>بستن</td><td></td><td></td><td><code>section.container &gt; div.modal-container.hide:nth-of-type(3) &gt; div.modal-box.large-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer &gt; button.btn.ripple</code></td><td></td><td>خیر</td><td></td></tr></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><h3>منوها و پیمایش</h3><details><summary>منو: سامانه فروش محصولات (11)</summary><pre>[
+  {
+    &quot;label&quot;: &quot;سامانه فروش محصولات گروه خودروسازی سایپا&quot;,
+    &quot;selector&quot;: &quot;#header_co_link&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;body &gt; div &gt; div.public-container &gt; header.flex-center &gt; div.menu-bar.container:nth-of-type(1) &gt; div.menu-items:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;پنل کاربری&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ca/dashboard&quot;
+  },
+  {
+    &quot;label&quot;: &quot;واریز وجه منتخبین&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(2) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/amazing&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تکمیل ثبت نام وکالتی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(3) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/circulation-with-token&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(4) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;خروج&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(5) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; div &gt; div.responsive-menu:nth-of-type(2) &gt; ul &gt; li &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;بستن&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;راهنمای خرید&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  }
+]</pre></details><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><section><h2>2. سامانه فروش خودرو | سایپا</h2><p>https://saipa.iranecar.com/purchase/circulation/RXPmR | تب: 9 | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 3 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody><tr><td>button</td><td></td><td>ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج</td><td>header_menu_button</td><td></td><td><code>#header_menu_button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>بستن</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>راهنمای خرید</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)</code></td><td></td><td>خیر</td><td></td></tr></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><h3>منوها و پیمایش</h3><details><summary>منو: سامانه فروش محصولات (11)</summary><pre>[
+  {
+    &quot;label&quot;: &quot;سامانه فروش محصولات گروه خودروسازی سایپا&quot;,
+    &quot;selector&quot;: &quot;#header_co_link&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;body &gt; div &gt; div.purchase-container &gt; header.flex-center &gt; div.menu-bar.container:nth-of-type(1) &gt; div.menu-items:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;پنل کاربری&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ca/dashboard&quot;
+  },
+  {
+    &quot;label&quot;: &quot;واریز وجه منتخبین&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(2) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/amazing&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تکمیل ثبت نام وکالتی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(3) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/circulation-with-token&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(4) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;خروج&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(5) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; div &gt; div.responsive-menu:nth-of-type(2) &gt; ul &gt; li &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;بستن&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;راهنمای خرید&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  }
+]</pre></details><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><section><h2>3. سامانه فروش خودرو | سایپا</h2><p>https://saipa.iranecar.com/auth/signin | تب: 9 | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 8 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody><tr><td>button</td><td></td><td>ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج</td><td>header_menu_button</td><td></td><td><code>#header_menu_button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>بستن</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>راهنمای خرید</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>tel</td><td>login_national_Code</td><td>login_national_Code</td><td></td><td><code>#login_national_Code</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>password</td><td>login_password</td><td>login_password</td><td></td><td><code>#login_password</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>تصویر امنیتی را وارد نمایید</td><td>login_captcha_input</td><td></td><td><code>#login_captcha_input</code></td><td>تصویر امنیتی را وارد نمایید</td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>ورود</td><td>login_submit_button</td><td></td><td><code>#login_submit_button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td></td><td>X</td><td></td><td></td><td><code>body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.snackbar-wrapper.top:nth-of-type(3) &gt; div.action-button-container:nth-of-type(2) &gt; button</code></td><td></td><td>خیر</td><td></td></tr></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><details><summary>possible_custom_form | html &gt; body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div.signin-form:nth-of-type(2) | 3 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_national_Code&quot;,
+    &quot;label&quot;: &quot;login_national_Code&quot;,
+    &quot;selector&quot;: &quot;#login_national_Code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;password&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_password&quot;,
+    &quot;label&quot;: &quot;login_password&quot;,
+    &quot;selector&quot;: &quot;#login_password&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#login_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><details><summary>inferred_form_container | html &gt; body &gt; div &gt; div.auth-container | 3 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_national_Code&quot;,
+    &quot;label&quot;: &quot;login_national_Code&quot;,
+    &quot;selector&quot;: &quot;#login_national_Code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;password&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_password&quot;,
+    &quot;label&quot;: &quot;login_password&quot;,
+    &quot;selector&quot;: &quot;#login_password&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#login_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><details><summary>custom_form | html &gt; body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div.signin-form:nth-of-type(2) | 3 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_national_Code&quot;,
+    &quot;label&quot;: &quot;login_national_Code&quot;,
+    &quot;selector&quot;: &quot;#login_national_Code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;password&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_password&quot;,
+    &quot;label&quot;: &quot;login_password&quot;,
+    &quot;selector&quot;: &quot;#login_password&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;login_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#login_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><h3>منوها و پیمایش</h3><details><summary>منو: سامانه فروش محصولات (11)</summary><pre>[
+  {
+    &quot;label&quot;: &quot;سامانه فروش محصولات گروه خودروسازی سایپا&quot;,
+    &quot;selector&quot;: &quot;#header_co_link&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;body &gt; div &gt; div.auth-container &gt; header.flex-center &gt; div.menu-bar.container:nth-of-type(1) &gt; div.menu-items:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;پنل کاربری&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ca/dashboard&quot;
+  },
+  {
+    &quot;label&quot;: &quot;واریز وجه منتخبین&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(2) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/amazing&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تکمیل ثبت نام وکالتی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(3) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/circulation-with-token&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(4) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;خروج&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(5) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; div &gt; div.responsive-menu:nth-of-type(2) &gt; ul &gt; li &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;بستن&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;راهنمای خرید&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  }
+]</pre></details><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><section><h2>4. سامانه فروش خودرو | سایپا</h2><p>https://saipa.iranecar.com/auth/signup | تب: 9 | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 13 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody><tr><td>button</td><td></td><td>ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج</td><td>header_menu_button</td><td></td><td><code>#header_menu_button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>بستن</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>راهنمای خرید</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td></td><td>X</td><td></td><td></td><td><code>body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.snackbar-wrapper.show:nth-of-type(1) &gt; div.action-button-container:nth-of-type(2) &gt; button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>signup_useFirstName</td><td>signup_useFirstName</td><td></td><td><code>#signup_useFirstName</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>signup_useLastName</td><td>signup_useLastName</td><td></td><td><code>#signup_useLastName</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>tel</td><td>signup_national_code</td><td>signup_national_code</td><td></td><td><code>#signup_national_code</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>signup_mobile</td><td>signup_mobile</td><td></td><td><code>#signup_mobile</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>email</td><td>signup_email</td><td>signup_email</td><td></td><td><code>#signup_email</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>signup_pass_input</td><td>signup_pass_input</td><td></td><td><code>#signup_pass_input</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>signup_repass_input</td><td>signup_repass_input</td><td></td><td><code>#signup_repass_input</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>تصویر امنیتی را وارد نمایید</td><td>signup_captcha_input</td><td></td><td><code>#signup_captcha_input</code></td><td>تصویر امنیتی را وارد نمایید</td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>ثبت نام</td><td>signup_submit_Button</td><td></td><td><code>#signup_submit_Button</code></td><td></td><td>خیر</td><td></td></tr></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><details><summary>possible_custom_form | html &gt; body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(2) &gt; div.signup-form:nth-of-type(2) | 8 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useFirstName&quot;,
+    &quot;label&quot;: &quot;signup_useFirstName&quot;,
+    &quot;selector&quot;: &quot;#signup_useFirstName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useLastName&quot;,
+    &quot;label&quot;: &quot;signup_useLastName&quot;,
+    &quot;selector&quot;: &quot;#signup_useLastName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_national_code&quot;,
+    &quot;label&quot;: &quot;signup_national_code&quot;,
+    &quot;selector&quot;: &quot;#signup_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_mobile&quot;,
+    &quot;label&quot;: &quot;signup_mobile&quot;,
+    &quot;selector&quot;: &quot;#signup_mobile&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_pass_input&quot;,
+    &quot;label&quot;: &quot;signup_pass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_pass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_repass_input&quot;,
+    &quot;label&quot;: &quot;signup_repass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_repass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#signup_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><details><summary>inferred_form_container | html &gt; body &gt; div &gt; div.auth-container | 8 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useFirstName&quot;,
+    &quot;label&quot;: &quot;signup_useFirstName&quot;,
+    &quot;selector&quot;: &quot;#signup_useFirstName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useLastName&quot;,
+    &quot;label&quot;: &quot;signup_useLastName&quot;,
+    &quot;selector&quot;: &quot;#signup_useLastName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_national_code&quot;,
+    &quot;label&quot;: &quot;signup_national_code&quot;,
+    &quot;selector&quot;: &quot;#signup_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_mobile&quot;,
+    &quot;label&quot;: &quot;signup_mobile&quot;,
+    &quot;selector&quot;: &quot;#signup_mobile&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_pass_input&quot;,
+    &quot;label&quot;: &quot;signup_pass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_pass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_repass_input&quot;,
+    &quot;label&quot;: &quot;signup_repass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_repass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#signup_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><details><summary>custom_form | html &gt; body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(2) &gt; div.signup-form:nth-of-type(2) | 8 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useFirstName&quot;,
+    &quot;label&quot;: &quot;signup_useFirstName&quot;,
+    &quot;selector&quot;: &quot;#signup_useFirstName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useLastName&quot;,
+    &quot;label&quot;: &quot;signup_useLastName&quot;,
+    &quot;selector&quot;: &quot;#signup_useLastName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_national_code&quot;,
+    &quot;label&quot;: &quot;signup_national_code&quot;,
+    &quot;selector&quot;: &quot;#signup_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_mobile&quot;,
+    &quot;label&quot;: &quot;signup_mobile&quot;,
+    &quot;selector&quot;: &quot;#signup_mobile&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_pass_input&quot;,
+    &quot;label&quot;: &quot;signup_pass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_pass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_repass_input&quot;,
+    &quot;label&quot;: &quot;signup_repass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_repass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#signup_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><h3>منوها و پیمایش</h3><details><summary>منو: سامانه فروش محصولات (11)</summary><pre>[
+  {
+    &quot;label&quot;: &quot;سامانه فروش محصولات گروه خودروسازی سایپا&quot;,
+    &quot;selector&quot;: &quot;#header_co_link&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;body &gt; div &gt; div.auth-container &gt; header.flex-center &gt; div.menu-bar.container:nth-of-type(1) &gt; div.menu-items:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;پنل کاربری&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ca/dashboard&quot;
+  },
+  {
+    &quot;label&quot;: &quot;واریز وجه منتخبین&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(2) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/amazing&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تکمیل ثبت نام وکالتی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(3) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/circulation-with-token&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(4) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;خروج&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(5) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; div &gt; div.responsive-menu:nth-of-type(2) &gt; ul &gt; li &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;بستن&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;راهنمای خرید&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  }
+]</pre></details><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><section><h2>5. سامانه فروش خودرو | سایپا</h2><p>https://saipa.iranecar.com/auth/forget-password | تب: 9 | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 8 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody><tr><td>button</td><td></td><td>ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج</td><td>header_menu_button</td><td></td><td><code>#header_menu_button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>بستن</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>راهنمای خرید</td><td></td><td></td><td><code>div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>tel</td><td>کد تایید پیامک شده را وارد کنید</td><td>forget_verify_code</td><td></td><td><code>#forget_verify_code</code></td><td>کد تایید پیامک شده را وارد کنید</td><td>خیر</td><td></td></tr><tr><td>input</td><td>text</td><td>تصویر امنیتی را وارد نمایید</td><td>forget_verify_code_captcha</td><td></td><td><code>#forget_verify_code_captcha</code></td><td>تصویر امنیتی را وارد نمایید</td><td>خیر</td><td></td></tr><tr><td>button</td><td>button</td><td>بررسی کد</td><td>forget_verify_submit_button</td><td></td><td><code>#forget_verify_submit_button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td></td><td>X</td><td></td><td></td><td><code>div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div:nth-of-type(2) &gt; div.signin-form &gt; div.snackbar-wrapper.top:nth-of-type(3) &gt; div.action-button-container:nth-of-type(2) &gt; button</code></td><td></td><td>خیر</td><td></td></tr><tr><td>button</td><td></td><td>X</td><td></td><td></td><td><code>body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.snackbar-wrapper.top:nth-of-type(3) &gt; div.action-button-container:nth-of-type(2) &gt; button</code></td><td></td><td>خیر</td><td></td></tr></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><details><summary>possible_custom_form | body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div:nth-of-type(2) &gt; div.signin-form | 2 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_verify_code&quot;,
+    &quot;label&quot;: &quot;کد تایید پیامک شده را وارد کنید&quot;,
+    &quot;selector&quot;: &quot;#forget_verify_code&quot;,
+    &quot;placeholder&quot;: &quot;کد تایید پیامک شده را وارد کنید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_verify_code_captcha&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#forget_verify_code_captcha&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><details><summary>inferred_form_container | html &gt; body &gt; div &gt; div.auth-container | 2 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_verify_code&quot;,
+    &quot;label&quot;: &quot;کد تایید پیامک شده را وارد کنید&quot;,
+    &quot;selector&quot;: &quot;#forget_verify_code&quot;,
+    &quot;placeholder&quot;: &quot;کد تایید پیامک شده را وارد کنید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_verify_code_captcha&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#forget_verify_code_captcha&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><details><summary>custom_form | body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div:nth-of-type(2) &gt; div.signin-form | 2 فیلد</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_verify_code&quot;,
+    &quot;label&quot;: &quot;کد تایید پیامک شده را وارد کنید&quot;,
+    &quot;selector&quot;: &quot;#forget_verify_code&quot;,
+    &quot;placeholder&quot;: &quot;کد تایید پیامک شده را وارد کنید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_verify_code_captcha&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#forget_verify_code_captcha&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  }
+]</pre></details><h3>منوها و پیمایش</h3><details><summary>منو: سامانه فروش محصولات (11)</summary><pre>[
+  {
+    &quot;label&quot;: &quot;سامانه فروش محصولات گروه خودروسازی سایپا&quot;,
+    &quot;selector&quot;: &quot;#header_co_link&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;body &gt; div &gt; div.auth-container &gt; header.flex-center &gt; div.menu-bar.container:nth-of-type(1) &gt; div.menu-items:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;پنل کاربری&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ca/dashboard&quot;
+  },
+  {
+    &quot;label&quot;: &quot;واریز وجه منتخبین&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(2) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/amazing&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تکمیل ثبت نام وکالتی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(3) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/purchase/circulation-with-token&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(4) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;خروج&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; button.sign &gt; div.user-menu-bar &gt; ul &gt; li:nth-of-type(5) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;منتخبین قرعه‌کشی&quot;,
+    &quot;selector&quot;: &quot;div.menu-bar.container:nth-of-type(1) &gt; div.left-side:nth-of-type(2) &gt; div &gt; div.responsive-menu:nth-of-type(2) &gt; ul &gt; li &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/public/winners&quot;
+  },
+  {
+    &quot;label&quot;: &quot;بستن&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;راهنمای خرید&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(2) &gt; div.modal-container.hide &gt; div.modal-box.-modal:nth-of-type(2) &gt; div.modal-body:nth-of-type(2) &gt; div.announce-items &gt; div.announce-footer:nth-of-type(2) &gt; button.btn.ripple:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  }
+]</pre></details><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><section><h2>6. signin2-Dq5_AIVv.png (WEBP Image, 532 × 431 pixels)</h2><p>https://saipa.iranecar.com/assets/signin2-Dq5_AIVv.png | تب: 11 | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 0 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><h3>منوها و پیمایش</h3><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><section><h2>7. signin2-Dq5_AIVv.png (WEBP Image, 532 × 431 pixels)</h2><p>https://saipa.iranecar.com/assets/signin2-Dq5_AIVv.png | تب:  | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 0 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><h3>منوها و پیمایش</h3><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><section><h2>8. وب سايت رسمي شركت سايپا - صفحه اصلي</h2><p>https://www.saipacorp.com/ | تب: 12 | فریم: 0</p><p>وضعیت بارگذاری: complete | کنترل: 3 | فرم: 0 | جدول: 0</p><h3>فهرست کنترل‌ها</h3><input class='filter' placeholder='جستجو در این صفحه...' oninput='filterRows(this)'><table><thead><tr><th>عنصر</th><th>نوع</th><th>عنوان</th><th>ID</th><th>Name</th><th>Selector</th><th>Placeholder</th><th>اجباری</th><th>گزینه‌های ثابت</th></tr></thead><tbody><tr><td>button</td><td>button</td><td>Toggle navigation</td><td></td><td></td><td><code>div.wrapper &gt; div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-header.pull-right:nth-of-type(1) &gt; button.navbar-toggle.pull-right</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>checkbox</td><td>اطلاعيه هاي فروش ويژه سايپا</td><td>collapsible-3</td><td>collapsible-3</td><td><code>#collapsible-3</code></td><td></td><td>خیر</td><td></td></tr><tr><td>input</td><td>checkbox</td><td>مناقصه ها و مزايده ها</td><td>collapsible-1</td><td>collapsible-1</td><td><code>#collapsible-1</code></td><td></td><td>خیر</td><td></td></tr></tbody></table><h3>فرم‌ها و گروه‌های احتمالی فرم</h3><h3>منوها و پیمایش</h3><details><summary>منو: جستجوي نمايندگيها گروه سايپا تحقيق و توسعه محصولات فروش مركز امور مشتريان مالكين خودرو حاکمیت شرکتی تماس با شركت English | العربية | فارسي (38)</summary><pre>[
+  {
+    &quot;label&quot;: &quot;صفحه اصلي&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container-fluid.saipa-backgroundcolor1:nth-of-type(1) &gt; div.container &gt; div.row &gt; div.col-md-6.pull-right &gt; a:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;جستجو&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container-fluid.saipa-backgroundcolor1:nth-of-type(1) &gt; div.container &gt; div.row &gt; div.col-md-6.pull-right &gt; a:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/Fa/Search&quot;
+  },
+  {
+    &quot;label&quot;: &quot;نقشه سايت&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container-fluid.saipa-backgroundcolor1:nth-of-type(1) &gt; div.container &gt; div.row &gt; div.col-md-6.pull-right &gt; a:nth-of-type(3)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/Fa/sitemap&quot;
+  },
+  {
+    &quot;label&quot;: &quot;جستجوي نمايندگيها&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container-fluid.saipa-backgroundcolor1:nth-of-type(1) &gt; div.container &gt; div.row &gt; div.col-md-6.pull-right &gt; a:nth-of-type(4)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/agencies/internaldealers&quot;
+  },
+  {
+    &quot;label&quot;: &quot;&quot;,
+    &quot;selector&quot;: &quot;div:nth-of-type(1) &gt; div.wrapper &gt; div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.hidden-xs:nth-of-type(2) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;Toggle navigation&quot;,
+    &quot;selector&quot;: &quot;div.wrapper &gt; div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-header.pull-right:nth-of-type(1) &gt; button.navbar-toggle.pull-right&quot;,
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;hrefPath&quot;: &quot;&quot;
+  },
+  {
+    &quot;label&quot;: &quot;گروه سايپا&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(1) &gt; a.dropdown-toggle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;سياستها و استراتژي ها&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(1) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/saipagroup/policiesandstrategies&quot;
+  },
+  {
+    &quot;label&quot;: &quot;شركت هاي زيرمجموعه&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(1) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/saipagroup/affiliates&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تاريخچه&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(1) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(3)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/saipagroup/history&quot;
+  },
+  {
+    &quot;label&quot;: &quot;مديران ارشد&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(1) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(4)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/saipagroup/top-management&quot;
+  },
+  {
+    &quot;label&quot;: &quot;مسئولیت های اجتماعی&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(1) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(5)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/saipagroup/csr&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تحقيق و توسعه&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(2) &gt; a.dropdown-toggle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;مركز تحقيقات و نوآوري&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(2) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/researchanddevelopment/airic&quot;
+  },
+  {
+    &quot;label&quot;: &quot;فرآیند توسعه محصول و طراحی&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(2) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/researchanddevelopment/product&quot;
+  },
+  {
+    &quot;label&quot;: &quot;فناوری‌های پیشرفته خودرویی&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(2) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(3)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/researchanddevelopment/advancedtechnology&quot;
+  },
+  {
+    &quot;label&quot;: &quot;محصولات&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(3) &gt; a.dropdown-toggle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;محصولات در حال تولید&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(3) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/products/producing&quot;
+  },
+  {
+    &quot;label&quot;: &quot;محصولات وارداتی&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(3) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/products/imported&quot;
+  },
+  {
+    &quot;label&quot;: &quot;محصولات پایان تولید یافته&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(3) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(3)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/products/expired&quot;
+  },
+  {
+    &quot;label&quot;: &quot;فروش&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(4) &gt; a.SubMenuTitle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/salepage&quot;
+  },
+  {
+    &quot;label&quot;: &quot;مركز امور مشتريان&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(5) &gt; a.SubMenuTitle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/crm&quot;
+  },
+  {
+    &quot;label&quot;: &quot;مالكين خودرو&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(6) &gt; a.SubMenuTitle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/1&quot;
+  },
+  {
+    &quot;label&quot;: &quot;حاکمیت شرکتی&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(7) &gt; a.SubMenuTitle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/ir&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تماس با شركت&quot;,
+    &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(8) &gt; a.dropdown-toggle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;تماس با شركت&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(8) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/contactus/contact&quot;
+  },
+  {
+    &quot;label&quot;: &quot;پرسش و پاسخ&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(8) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/contactus/faq&quot;
+  },
+  {
+    &quot;label&quot;: &quot;درخواست بازديد از گروه خودروسازي سايپا&quot;,
+    &quot;selector&quot;: &quot;div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(8) &gt; div.dropdown-menu.mega-dropdown-menu &gt; div.container &gt; a.SubMenuTitle:nth-of-type(3)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa/contactus/reviewrequest&quot;
+  },
+  {
+    &quot;label&quot;: &quot;Persian&quot;,
+    &quot;selector&quot;: &quot;div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(1) &gt; ul.nav.navbar-nav &gt; li.dropdown &gt; a.dropdown-toggle&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;English&quot;,
+    &quot;selector&quot;: &quot;div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(1) &gt; ul.nav.navbar-nav &gt; li.dropdown &gt; ul.dropdown-menu.dropdown-user &gt; li:nth-of-type(1) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/en&quot;
+  },
+  {
+    &quot;label&quot;: &quot;Arabic&quot;,
+    &quot;selector&quot;: &quot;div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(1) &gt; ul.nav.navbar-nav &gt; li.dropdown &gt; ul.dropdown-menu.dropdown-user &gt; li:nth-of-type(2) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ar&quot;
+  },
+  {
+    &quot;label&quot;: &quot;Persian&quot;,
+    &quot;selector&quot;: &quot;div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(1) &gt; ul.nav.navbar-nav &gt; li.dropdown &gt; ul.dropdown-menu.dropdown-user &gt; li:nth-of-type(3) &gt; a&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/&quot;
+  },
+  {
+    &quot;label&quot;: &quot;En&quot;,
+    &quot;selector&quot;: &quot;div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(2) &gt; a.btn.btn-default:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/en&quot;
+  },
+  {
+    &quot;label&quot;: &quot;Ar&quot;,
+    &quot;selector&quot;: &quot;div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(2) &gt; a.btn.btn-default:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ar&quot;
+  },
+  {
+    &quot;label&quot;: &quot;Fa&quot;,
+    &quot;selector&quot;: &quot;div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(2) &gt; a.btn.btn-default:nth-of-type(3)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa&quot;
+  },
+  {
+    &quot;label&quot;: &quot;English&quot;,
+    &quot;selector&quot;: &quot;div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left.changeLanguage:nth-of-type(3) &gt; a:nth-of-type(1)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/en&quot;
+  },
+  {
+    &quot;label&quot;: &quot;العربية&quot;,
+    &quot;selector&quot;: &quot;div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left.changeLanguage:nth-of-type(3) &gt; a:nth-of-type(2)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/ar&quot;
+  },
+  {
+    &quot;label&quot;: &quot;فارسي&quot;,
+    &quot;selector&quot;: &quot;div.navbar-wrapper:nth-of-type(1) &gt; div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left.changeLanguage:nth-of-type(3) &gt; a:nth-of-type(3)&quot;,
+    &quot;tag&quot;: &quot;a&quot;,
+    &quot;hrefPath&quot;: &quot;/fa&quot;
+  }
+]</pre></details><h3>جدول‌ها و سرستون‌ها</h3><pre>[]</pre></section><h2>رویدادهای ثبت‌شده</h2><table><tr><th>#</th><th>نوع</th><th>مسیر</th><th>عنصر</th><th>جزئیات</th></tr><tr><td>1</td><td>click</td><td>https://saipa.iranecar.com/public/home</td><td>انتخاب خودرو</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:36:59.979Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/public/home&quot;,
+  &quot;tag&quot;: &quot;button&quot;,
+  &quot;label&quot;: &quot;انتخاب خودرو&quot;,
+  &quot;selector&quot;: &quot;#home_circ_button_RXPmR&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:36:59.987Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>2</td><td>submit_attempt</td><td>https://saipa.iranecar.com/purchase/circulation/RXPmR</td><td>ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج</td><td><pre>{
+  &quot;type&quot;: &quot;submit_attempt&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:02.742Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/purchase/circulation/RXPmR&quot;,
+  &quot;tag&quot;: &quot;button&quot;,
+  &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+  &quot;selector&quot;: &quot;#header_menu_button&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;submitter&quot;: {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;type&quot;: &quot;&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;header_menu_button&quot;,
+    &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;form&quot;: {
+    &quot;kind&quot;: &quot;unresolved&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;label&quot;: &quot;&quot;,
+    &quot;fieldCount&quot;: 0,
+    &quot;fields&quot;: [],
+    &quot;controls&quot;: [],
+    &quot;submitters&quot;: [
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;header_menu_button&quot;,
+        &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+        &quot;selector&quot;: &quot;#header_menu_button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ]
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:02.750Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>3</td><td>click</td><td>https://saipa.iranecar.com/auth/signin</td><td>ثبت نام</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:04.746Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signin&quot;,
+  &quot;tag&quot;: &quot;a&quot;,
+  &quot;label&quot;: &quot;ثبت نام&quot;,
+  &quot;selector&quot;: &quot;#login_tabbar_register&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;/auth/signup&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:04.755Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>4</td><td>click</td><td>https://saipa.iranecar.com/auth/signup</td><td>ورود</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:09.577Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;tag&quot;: &quot;a&quot;,
+  &quot;label&quot;: &quot;ورود&quot;,
+  &quot;selector&quot;: &quot;#login_tabbar_enter&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;/auth/signin&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:09.584Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>5</td><td>click</td><td>https://saipa.iranecar.com/auth/signin</td><td>کلمه عبور خود را فراموش کرده اید؟</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:14.078Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signin&quot;,
+  &quot;tag&quot;: &quot;a&quot;,
+  &quot;label&quot;: &quot;کلمه عبور خود را فراموش کرده اید؟&quot;,
+  &quot;selector&quot;: &quot;#login_forget_link&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;/auth/forget-password&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:14.088Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>6</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>forget_national_code</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:19.726Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_national_code&quot;,
+    &quot;label&quot;: &quot;forget_national_code&quot;,
+    &quot;selector&quot;: &quot;#forget_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:19.738Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>7</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>forget_mobile</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:20.758Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_mobile&quot;,
+    &quot;label&quot;: &quot;forget_mobile&quot;,
+    &quot;selector&quot;: &quot;#forget_mobile&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:20.781Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>8</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>تصویر امنیتی را وارد نمایید</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:22.118Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_captcha&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#forget_captcha&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:22.140Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>9</td><td>submit_attempt</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>ارسال کد تائید</td><td><pre>{
+  &quot;type&quot;: &quot;submit_attempt&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:22.224Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;tag&quot;: &quot;button&quot;,
+  &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+  &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;submitter&quot;: {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;type&quot;: &quot;button&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_submit_button&quot;,
+    &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+    &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;form&quot;: {
+    &quot;kind&quot;: &quot;custom_form&quot;,
+    &quot;selector&quot;: &quot;body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div:nth-of-type(2) &gt; div.signin-form&quot;,
+    &quot;label&quot;: &quot;*کدملی:&quot;,
+    &quot;fieldCount&quot;: 3,
+    &quot;fields&quot;: [
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;tel&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_national_code&quot;,
+        &quot;label&quot;: &quot;forget_national_code&quot;,
+        &quot;selector&quot;: &quot;#forget_national_code&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_mobile&quot;,
+        &quot;label&quot;: &quot;forget_mobile&quot;,
+        &quot;selector&quot;: &quot;#forget_mobile&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_captcha&quot;,
+        &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;selector&quot;: &quot;#forget_captcha&quot;,
+        &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ],
+    &quot;controls&quot;: [
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;tel&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_national_code&quot;,
+        &quot;label&quot;: &quot;forget_national_code&quot;,
+        &quot;selector&quot;: &quot;#forget_national_code&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_mobile&quot;,
+        &quot;label&quot;: &quot;forget_mobile&quot;,
+        &quot;selector&quot;: &quot;#forget_mobile&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_captcha&quot;,
+        &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;selector&quot;: &quot;#forget_captcha&quot;,
+        &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;button&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_submit_button&quot;,
+        &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+        &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;&quot;,
+        &quot;label&quot;: &quot;X&quot;,
+        &quot;selector&quot;: &quot;div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div:nth-of-type(2) &gt; div.signin-form &gt; div.snackbar-wrapper.top:nth-of-type(4) &gt; div.action-button-container:nth-of-type(2) &gt; button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ],
+    &quot;submitters&quot;: [
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;button&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_submit_button&quot;,
+        &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+        &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ]
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:22.238Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>10</td><td>route_change</td><td>https://saipa.iranecar.com/auth/signin</td><td></td><td><pre>{
+  &quot;type&quot;: &quot;route_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:31.205Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signin&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:31.234Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>11</td><td>route_change</td><td>https://saipa.iranecar.com/auth/signup</td><td></td><td><pre>{
+  &quot;type&quot;: &quot;route_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:32.346Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:32.367Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>12</td><td>route_change</td><td>https://saipa.iranecar.com/auth/signin</td><td></td><td><pre>{
+  &quot;type&quot;: &quot;route_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:33.753Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signin&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:33.782Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>13</td><td>route_change</td><td>https://saipa.iranecar.com/purchase/circulation/RXPmR</td><td></td><td><pre>{
+  &quot;type&quot;: &quot;route_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:37.396Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/purchase/circulation/RXPmR&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:37.405Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>14</td><td>click</td><td>https://saipa.iranecar.com/purchase/circulation/RXPmR</td><td>وب سایت گروه خودرو سازی سایپا</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:46.511Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/purchase/circulation/RXPmR&quot;,
+  &quot;tag&quot;: &quot;a&quot;,
+  &quot;label&quot;: &quot;وب سایت گروه خودرو سازی سایپا&quot;,
+  &quot;selector&quot;: &quot;footer &gt; div.menu-items:nth-of-type(1) &gt; div.flex.flex-row &gt; div.links:nth-of-type(2) &gt; ul:nth-of-type(3) &gt; li:nth-of-type(2) &gt; a&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;/&quot;,
+  &quot;target&quot;: &quot;_blank&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:46.528Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>15</td><td>submit_attempt</td><td>https://saipa.iranecar.com/purchase/circulation/RXPmR</td><td>ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج</td><td><pre>{
+  &quot;type&quot;: &quot;submit_attempt&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:55.630Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/purchase/circulation/RXPmR&quot;,
+  &quot;tag&quot;: &quot;button&quot;,
+  &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+  &quot;selector&quot;: &quot;#header_menu_button&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;submitter&quot;: {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;type&quot;: &quot;&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;header_menu_button&quot;,
+    &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;form&quot;: {
+    &quot;kind&quot;: &quot;unresolved&quot;,
+    &quot;selector&quot;: &quot;#header_menu_button&quot;,
+    &quot;label&quot;: &quot;&quot;,
+    &quot;fieldCount&quot;: 0,
+    &quot;fields&quot;: [],
+    &quot;controls&quot;: [],
+    &quot;submitters&quot;: [
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;header_menu_button&quot;,
+        &quot;label&quot;: &quot;ورود|ثبت نام پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج&quot;,
+        &quot;selector&quot;: &quot;#header_menu_button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ]
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:55.642Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>16</td><td>click</td><td>https://saipa.iranecar.com/auth/signin</td><td>ثبت نام</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:57.032Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signin&quot;,
+  &quot;tag&quot;: &quot;a&quot;,
+  &quot;label&quot;: &quot;ثبت نام&quot;,
+  &quot;selector&quot;: &quot;#login_tabbar_register&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;/auth/signup&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:57.044Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>17</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_useFirstName</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:37:59.434Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useFirstName&quot;,
+    &quot;label&quot;: &quot;signup_useFirstName&quot;,
+    &quot;selector&quot;: &quot;#signup_useFirstName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:37:59.449Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>18</td><td>dynamic_ui</td><td>https://www.saipacorp.com/</td><td>سياستها و استراتژي ها|شركت هاي زيرمجموعه|تاريخچه|مديران ارشد|مسئولیت های اجتماعی|</td><td><pre>{
+  &quot;type&quot;: &quot;dynamic_ui&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.118Z&quot;,
+  &quot;origin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;path&quot;: &quot;/&quot;,
+  &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(1) &gt; div.dropdown-menu.mega-dropdown-menu&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;label&quot;: &quot;سياستها و استراتژي ها|شركت هاي زيرمجموعه|تاريخچه|مديران ارشد|مسئولیت های اجتماعی|&quot;,
+  &quot;controls&quot;: [],
+  &quot;forms&quot;: [],
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.129Z&quot;,
+  &quot;tabId&quot;: 12,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;framePath&quot;: &quot;/&quot;
+}</pre></td></tr><tr><td>19</td><td>dynamic_ui</td><td>https://www.saipacorp.com/</td><td>مركز تحقيقات و نوآوري|فرآیند توسعه محصول و طراحی|فناوری‌های پیشرفته خودرویی|</td><td><pre>{
+  &quot;type&quot;: &quot;dynamic_ui&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.122Z&quot;,
+  &quot;origin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;path&quot;: &quot;/&quot;,
+  &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(2) &gt; div.dropdown-menu.mega-dropdown-menu&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;label&quot;: &quot;مركز تحقيقات و نوآوري|فرآیند توسعه محصول و طراحی|فناوری‌های پیشرفته خودرویی|&quot;,
+  &quot;controls&quot;: [],
+  &quot;forms&quot;: [],
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.145Z&quot;,
+  &quot;tabId&quot;: 12,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;framePath&quot;: &quot;/&quot;
+}</pre></td></tr><tr><td>20</td><td>dynamic_ui</td><td>https://www.saipacorp.com/</td><td>محصولات در حال تولید|محصولات وارداتی|محصولات پایان تولید یافته|</td><td><pre>{
+  &quot;type&quot;: &quot;dynamic_ui&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.125Z&quot;,
+  &quot;origin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;path&quot;: &quot;/&quot;,
+  &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(3) &gt; div.dropdown-menu.mega-dropdown-menu&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;label&quot;: &quot;محصولات در حال تولید|محصولات وارداتی|محصولات پایان تولید یافته|&quot;,
+  &quot;controls&quot;: [],
+  &quot;forms&quot;: [],
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.162Z&quot;,
+  &quot;tabId&quot;: 12,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;framePath&quot;: &quot;/&quot;
+}</pre></td></tr><tr><td>21</td><td>dynamic_ui</td><td>https://www.saipacorp.com/</td><td>div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(4) &gt; div.dropdown-menu.mega-dropdown-menu</td><td><pre>{
+  &quot;type&quot;: &quot;dynamic_ui&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.127Z&quot;,
+  &quot;origin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;path&quot;: &quot;/&quot;,
+  &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(4) &gt; div.dropdown-menu.mega-dropdown-menu&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;label&quot;: &quot;&quot;,
+  &quot;controls&quot;: [],
+  &quot;forms&quot;: [],
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.177Z&quot;,
+  &quot;tabId&quot;: 12,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;framePath&quot;: &quot;/&quot;
+}</pre></td></tr><tr><td>22</td><td>dynamic_ui</td><td>https://www.saipacorp.com/</td><td>div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(6) &gt; div.dropdown-menu.mega-dropdown-menu</td><td><pre>{
+  &quot;type&quot;: &quot;dynamic_ui&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.127Z&quot;,
+  &quot;origin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;path&quot;: &quot;/&quot;,
+  &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li:nth-of-type(6) &gt; div.dropdown-menu.mega-dropdown-menu&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;label&quot;: &quot;&quot;,
+  &quot;controls&quot;: [],
+  &quot;forms&quot;: [],
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.197Z&quot;,
+  &quot;tabId&quot;: 12,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;framePath&quot;: &quot;/&quot;
+}</pre></td></tr><tr><td>23</td><td>dynamic_ui</td><td>https://www.saipacorp.com/</td><td>تماس با شركت|پرسش و پاسخ|درخواست بازديد از گروه خودروسازي سايپا|</td><td><pre>{
+  &quot;type&quot;: &quot;dynamic_ui&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.127Z&quot;,
+  &quot;origin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;path&quot;: &quot;/&quot;,
+  &quot;selector&quot;: &quot;div.container &gt; div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; div.nav.navbar-nav &gt; li.dropdown.mega-dropdown:nth-of-type(8) &gt; div.dropdown-menu.mega-dropdown-menu&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;label&quot;: &quot;تماس با شركت|پرسش و پاسخ|درخواست بازديد از گروه خودروسازي سايپا|&quot;,
+  &quot;controls&quot;: [],
+  &quot;forms&quot;: [],
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.215Z&quot;,
+  &quot;tabId&quot;: 12,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;framePath&quot;: &quot;/&quot;
+}</pre></td></tr><tr><td>24</td><td>dynamic_ui</td><td>https://www.saipacorp.com/</td><td>English Arabic Persian</td><td><pre>{
+  &quot;type&quot;: &quot;dynamic_ui&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.128Z&quot;,
+  &quot;origin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;path&quot;: &quot;/&quot;,
+  &quot;selector&quot;: &quot;div.navbar.navbar-default &gt; div.container.MainMenuContainer:nth-of-type(3) &gt; div.navbar-collapse.collapse:nth-of-type(2) &gt; span.pull-left:nth-of-type(1) &gt; ul.nav.navbar-nav &gt; li.dropdown &gt; ul.dropdown-menu.dropdown-user&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;label&quot;: &quot;English Arabic Persian&quot;,
+  &quot;controls&quot;: [],
+  &quot;forms&quot;: [],
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.231Z&quot;,
+  &quot;tabId&quot;: 12,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://www.saipacorp.com&quot;,
+  &quot;framePath&quot;: &quot;/&quot;
+}</pre></td></tr><tr><td>25</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_useLastName</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:01.249Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_useLastName&quot;,
+    &quot;label&quot;: &quot;signup_useLastName&quot;,
+    &quot;selector&quot;: &quot;#signup_useLastName&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:01.270Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>26</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_national_code</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:03.233Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_national_code&quot;,
+    &quot;label&quot;: &quot;signup_national_code&quot;,
+    &quot;selector&quot;: &quot;#signup_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:03.250Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>27</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_national_code</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:04.376Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_national_code&quot;,
+    &quot;label&quot;: &quot;signup_national_code&quot;,
+    &quot;selector&quot;: &quot;#signup_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:04.402Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>28</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_national_code</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:05.288Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_national_code&quot;,
+    &quot;label&quot;: &quot;signup_national_code&quot;,
+    &quot;selector&quot;: &quot;#signup_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:05.317Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>29</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_mobile</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:08.727Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_mobile&quot;,
+    &quot;label&quot;: &quot;signup_mobile&quot;,
+    &quot;selector&quot;: &quot;#signup_mobile&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:08.742Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>30</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_email</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:12.200Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:12.210Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>31</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_email</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:13.115Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:13.128Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>32</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_email</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:16.091Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:16.105Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>33</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_email</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:19.265Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:19.285Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>34</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_email</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:21.080Z&quot;,
+  &quot;source&quot;: &quot;change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;email&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_email&quot;,
+    &quot;label&quot;: &quot;signup_email&quot;,
+    &quot;selector&quot;: &quot;#signup_email&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:21.103Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>35</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_pass_input</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:27.435Z&quot;,
+  &quot;source&quot;: &quot;change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;password&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_pass_input&quot;,
+    &quot;label&quot;: &quot;signup_pass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_pass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:27.456Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>36</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>signup_repass_input</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:29.867Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_repass_input&quot;,
+    &quot;label&quot;: &quot;signup_repass_input&quot;,
+    &quot;selector&quot;: &quot;#signup_repass_input&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:29.891Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>37</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>تصویر امنیتی را وارد نمایید</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:31.473Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#signup_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:31.486Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>38</td><td>field_change</td><td>https://saipa.iranecar.com/auth/signup</td><td>تصویر امنیتی را وارد نمایید</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:32.597Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_captcha_input&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#signup_captcha_input&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:32.616Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>39</td><td>submit_attempt</td><td>https://saipa.iranecar.com/auth/signup</td><td>ثبت نام</td><td><pre>{
+  &quot;type&quot;: &quot;submit_attempt&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:32.673Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;tag&quot;: &quot;button&quot;,
+  &quot;label&quot;: &quot;ثبت نام&quot;,
+  &quot;selector&quot;: &quot;#signup_submit_Button&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;submitter&quot;: {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;type&quot;: &quot;button&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;signup_submit_Button&quot;,
+    &quot;label&quot;: &quot;ثبت نام&quot;,
+    &quot;selector&quot;: &quot;#signup_submit_Button&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;form&quot;: {
+    &quot;kind&quot;: &quot;custom_form&quot;,
+    &quot;selector&quot;: &quot;html &gt; body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(2) &gt; div.signup-form:nth-of-type(2)&quot;,
+    &quot;label&quot;: &quot;*نام:&quot;,
+    &quot;fieldCount&quot;: 8,
+    &quot;fields&quot;: [
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_useFirstName&quot;,
+        &quot;label&quot;: &quot;signup_useFirstName&quot;,
+        &quot;selector&quot;: &quot;#signup_useFirstName&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_useLastName&quot;,
+        &quot;label&quot;: &quot;signup_useLastName&quot;,
+        &quot;selector&quot;: &quot;#signup_useLastName&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;tel&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_national_code&quot;,
+        &quot;label&quot;: &quot;signup_national_code&quot;,
+        &quot;selector&quot;: &quot;#signup_national_code&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_mobile&quot;,
+        &quot;label&quot;: &quot;signup_mobile&quot;,
+        &quot;selector&quot;: &quot;#signup_mobile&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;email&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_email&quot;,
+        &quot;label&quot;: &quot;signup_email&quot;,
+        &quot;selector&quot;: &quot;#signup_email&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_pass_input&quot;,
+        &quot;label&quot;: &quot;signup_pass_input&quot;,
+        &quot;selector&quot;: &quot;#signup_pass_input&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_repass_input&quot;,
+        &quot;label&quot;: &quot;signup_repass_input&quot;,
+        &quot;selector&quot;: &quot;#signup_repass_input&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_captcha_input&quot;,
+        &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;selector&quot;: &quot;#signup_captcha_input&quot;,
+        &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ],
+    &quot;controls&quot;: [
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_useFirstName&quot;,
+        &quot;label&quot;: &quot;signup_useFirstName&quot;,
+        &quot;selector&quot;: &quot;#signup_useFirstName&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_useLastName&quot;,
+        &quot;label&quot;: &quot;signup_useLastName&quot;,
+        &quot;selector&quot;: &quot;#signup_useLastName&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;tel&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_national_code&quot;,
+        &quot;label&quot;: &quot;signup_national_code&quot;,
+        &quot;selector&quot;: &quot;#signup_national_code&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_mobile&quot;,
+        &quot;label&quot;: &quot;signup_mobile&quot;,
+        &quot;selector&quot;: &quot;#signup_mobile&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;email&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_email&quot;,
+        &quot;label&quot;: &quot;signup_email&quot;,
+        &quot;selector&quot;: &quot;#signup_email&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_pass_input&quot;,
+        &quot;label&quot;: &quot;signup_pass_input&quot;,
+        &quot;selector&quot;: &quot;#signup_pass_input&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_repass_input&quot;,
+        &quot;label&quot;: &quot;signup_repass_input&quot;,
+        &quot;selector&quot;: &quot;#signup_repass_input&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_captcha_input&quot;,
+        &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;selector&quot;: &quot;#signup_captcha_input&quot;,
+        &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;button&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_submit_Button&quot;,
+        &quot;label&quot;: &quot;ثبت نام&quot;,
+        &quot;selector&quot;: &quot;#signup_submit_Button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ],
+    &quot;submitters&quot;: [
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;button&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;signup_submit_Button&quot;,
+        &quot;label&quot;: &quot;ثبت نام&quot;,
+        &quot;selector&quot;: &quot;#signup_submit_Button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ]
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:32.684Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>40</td><td>click</td><td>https://saipa.iranecar.com/auth/signup</td><td>ورود</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:36.143Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signup&quot;,
+  &quot;tag&quot;: &quot;a&quot;,
+  &quot;label&quot;: &quot;ورود&quot;,
+  &quot;selector&quot;: &quot;#login_tabbar_enter&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;/auth/signin&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:36.154Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>41</td><td>click</td><td>https://saipa.iranecar.com/auth/signin</td><td>کلمه عبور خود را فراموش کرده اید؟</td><td><pre>{
+  &quot;type&quot;: &quot;click&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:38.065Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/signin&quot;,
+  &quot;tag&quot;: &quot;a&quot;,
+  &quot;label&quot;: &quot;کلمه عبور خود را فراموش کرده اید؟&quot;,
+  &quot;selector&quot;: &quot;#login_forget_link&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;/auth/forget-password&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:38.083Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>42</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>forget_national_code</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:41.516Z&quot;,
+  &quot;source&quot;: &quot;input+change&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;tel&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_national_code&quot;,
+    &quot;label&quot;: &quot;forget_national_code&quot;,
+    &quot;selector&quot;: &quot;#forget_national_code&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:41.532Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>43</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>forget_mobile</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:43.715Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_mobile&quot;,
+    &quot;label&quot;: &quot;forget_mobile&quot;,
+    &quot;selector&quot;: &quot;#forget_mobile&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:43.739Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>44</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>forget_mobile</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:45.948Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_mobile&quot;,
+    &quot;label&quot;: &quot;forget_mobile&quot;,
+    &quot;selector&quot;: &quot;#forget_mobile&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:45.959Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>45</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>تصویر امنیتی را وارد نمایید</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:47.817Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_captcha&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#forget_captcha&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:47.828Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>46</td><td>field_change</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>تصویر امنیتی را وارد نمایید</td><td><pre>{
+  &quot;type&quot;: &quot;field_change&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:48.746Z&quot;,
+  &quot;source&quot;: &quot;input&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;field&quot;: {
+    &quot;tag&quot;: &quot;input&quot;,
+    &quot;type&quot;: &quot;text&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_captcha&quot;,
+    &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;selector&quot;: &quot;#forget_captcha&quot;,
+    &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:48.768Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr><tr><td>47</td><td>submit_attempt</td><td>https://saipa.iranecar.com/auth/forget-password</td><td>ارسال کد تائید</td><td><pre>{
+  &quot;type&quot;: &quot;submit_attempt&quot;,
+  &quot;at&quot;: &quot;2026-12-05T17:38:49.078Z&quot;,
+  &quot;origin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;path&quot;: &quot;/auth/forget-password&quot;,
+  &quot;tag&quot;: &quot;button&quot;,
+  &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+  &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+  &quot;role&quot;: &quot;&quot;,
+  &quot;hrefPath&quot;: &quot;&quot;,
+  &quot;target&quot;: &quot;&quot;,
+  &quot;actionHint&quot;: &quot;&quot;,
+  &quot;submitter&quot;: {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;type&quot;: &quot;button&quot;,
+    &quot;name&quot;: &quot;&quot;,
+    &quot;id&quot;: &quot;forget_submit_button&quot;,
+    &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+    &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+    &quot;placeholder&quot;: &quot;&quot;,
+    &quot;role&quot;: &quot;&quot;,
+    &quot;required&quot;: false,
+    &quot;disabled&quot;: false,
+    &quot;multiple&quot;: false,
+    &quot;valueCaptured&quot;: false
+  },
+  &quot;form&quot;: {
+    &quot;kind&quot;: &quot;custom_form&quot;,
+    &quot;selector&quot;: &quot;body &gt; div &gt; div.auth-container &gt; div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div:nth-of-type(2) &gt; div.signin-form&quot;,
+    &quot;label&quot;: &quot;*کدملی:&quot;,
+    &quot;fieldCount&quot;: 3,
+    &quot;fields&quot;: [
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;tel&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_national_code&quot;,
+        &quot;label&quot;: &quot;forget_national_code&quot;,
+        &quot;selector&quot;: &quot;#forget_national_code&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_mobile&quot;,
+        &quot;label&quot;: &quot;forget_mobile&quot;,
+        &quot;selector&quot;: &quot;#forget_mobile&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_captcha&quot;,
+        &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;selector&quot;: &quot;#forget_captcha&quot;,
+        &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ],
+    &quot;controls&quot;: [
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;tel&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_national_code&quot;,
+        &quot;label&quot;: &quot;forget_national_code&quot;,
+        &quot;selector&quot;: &quot;#forget_national_code&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_mobile&quot;,
+        &quot;label&quot;: &quot;forget_mobile&quot;,
+        &quot;selector&quot;: &quot;#forget_mobile&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;input&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_captcha&quot;,
+        &quot;label&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;selector&quot;: &quot;#forget_captcha&quot;,
+        &quot;placeholder&quot;: &quot;تصویر امنیتی را وارد نمایید&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;button&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_submit_button&quot;,
+        &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+        &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      },
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;&quot;,
+        &quot;label&quot;: &quot;X&quot;,
+        &quot;selector&quot;: &quot;div.sign-container.container &gt; div.auth-items:nth-of-type(1) &gt; div:nth-of-type(2) &gt; div.signin-form &gt; div.snackbar-wrapper.top:nth-of-type(4) &gt; div.action-button-container:nth-of-type(2) &gt; button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ],
+    &quot;submitters&quot;: [
+      {
+        &quot;tag&quot;: &quot;button&quot;,
+        &quot;type&quot;: &quot;button&quot;,
+        &quot;name&quot;: &quot;&quot;,
+        &quot;id&quot;: &quot;forget_submit_button&quot;,
+        &quot;label&quot;: &quot;ارسال کد تائید&quot;,
+        &quot;selector&quot;: &quot;#forget_submit_button&quot;,
+        &quot;placeholder&quot;: &quot;&quot;,
+        &quot;role&quot;: &quot;&quot;,
+        &quot;required&quot;: false,
+        &quot;disabled&quot;: false,
+        &quot;multiple&quot;: false,
+        &quot;valueCaptured&quot;: false
+      }
+    ]
+  },
+  &quot;receivedAt&quot;: &quot;2026-12-05T17:38:49.091Z&quot;,
+  &quot;tabId&quot;: 9,
+  &quot;frameId&quot;: 0,
+  &quot;frameOrigin&quot;: &quot;https://saipa.iranecar.com&quot;,
+  &quot;framePath&quot;: &quot;/public/home&quot;
+}</pre></td></tr></table><script>function filterRows(i){let q=i.value.toLowerCase(),t=i.nextElementSibling;for(let r of t.querySelectorAll('tbody tr'))r.style.display=r.innerText.toLowerCase().includes(q)?'':'none';}</script></html>
