@@ -1,0 +1,13 @@
+Baseer Explorer 1.2.0 report schema
+pages[].snapshot: readyState, viewport, headings, controls, forms,
+possibleCustomForms, navigation, tables.
+pages[] identity: tabId + frameId + origin + path. Different frames are stored separately.
+controls: tag, type, name, id, label, selector, placeholder, role, required,
+disabled, multiple, valueCaptured=false, options[].
+options: fixed option text/value/disabled/group only; never selected value.
+events: click, field_change (metadata only; text input events are debounced),
+form_submit (metadata only), route_change, dynamic_ui.
+Dynamic UI records are refreshed when the visible control metadata changes.
+Open shadow roots are scanned for supported controls.
+Privacy: no entered/selected field values, credentials, personal data, cookies,
+tokens, storage, network request bodies, or server responses.
