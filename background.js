@@ -1,8 +1,8 @@
-/* Baseer Explorer 1.5.0 - serialized storage transactions */
+/* Baseer Explorer 1.5.1 - serialized storage transactions */
 "use strict";
 const KEY="bx_session_v1", MAX_EVENTS=10000, MAX_PAGES=500;
 let queue=Promise.resolve();
-const empty=()=>({schemaVersion:3,tool:"Baseer Explorer",version:"1.5.0",sessionId:null,sessionName:"",status:"idle",startedAt:null,stoppedAt:null,updatedAt:null,pages:[],tabs:[],events:[],notes:[],counters:{events:0,pages:0,tabs:0,droppedEvents:0}});
+const empty=()=>({schemaVersion:3,tool:"Baseer Explorer",version:"1.5.1",sessionId:null,sessionName:"",status:"idle",startedAt:null,stoppedAt:null,updatedAt:null,pages:[],tabs:[],events:[],notes:[],counters:{events:0,pages:0,tabs:0,droppedEvents:0}});
 async function read(){const d=await browser.storage.local.get(KEY);return d[KEY]||empty();}
 function transact(fn){const job=queue.then(async()=>{const s=await read();const result=await fn(s);s.updatedAt=new Date().toISOString();await browser.storage.local.set({[KEY]:s});return result;});queue=job.catch(()=>{});return job;}
 function urlParts(raw){try{const u=new URL(raw);if(!/^https?:$/.test(u.protocol))return null;return {origin:u.origin,path:u.pathname};}catch(_){return null;}}
