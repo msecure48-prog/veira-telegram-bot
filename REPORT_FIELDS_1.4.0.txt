@@ -1,0 +1,41 @@
+Baseer Explorer 1.4.0 - Report schema
+=======================================
+
+Session
+- version: 1.4.0
+- schemaVersion: 3
+- pages: snapshots keyed by tabId + frameId + origin + path
+- events: timestamped interaction and navigation records
+
+Page snapshot
+- headings, viewport, readyState
+- controls: visible/available control metadata; valueCaptured=false
+- forms: native HTML forms
+- possibleCustomForms: bounded candidate groups based on form-like containers
+- inferredForms: likely custom forms associated with submit-like controls
+- navigation: links/buttons and destination paths
+- tables: captions, headers and dimensions
+
+Control metadata
+- tag, type, name, id, label, selector, placeholder, role, required, disabled
+- sensitive: heuristic flag based on type/name/id/placeholder/autocomplete/aria-label
+- valueCaptured: always false
+- select options: static option text/value/disabled/group definitions only
+
+Events
+- click: ordinary click metadata
+- submit_attempt: native submit button or explicit action button within a form region
+- form_submit: native browser submit event
+- field_change: debounced field interaction; sensitive fields are excluded
+- dynamic_ui: visible menus/dialogs and their controls and interactive items
+- route_change: SPA/history navigation
+
+Privacy and interpretation
+- No entered text, selected value, editable content, password, OTP, cookies, tokens,
+  local/session storage, network requests/responses or form body is collected.
+- Static SELECT option definitions may be recorded; the selected option is not read.
+- Cross-origin iframe events are excluded by default.
+- Visible labels and page titles may still contain personal information.
+- sensitive is a heuristic classification, not a guarantee of detecting every sensitive field.
+- submit_attempt does not prove that the server accepted or completed an operation.
+- Custom form grouping is heuristic and requires real-browser validation.
