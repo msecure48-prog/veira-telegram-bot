@@ -1,0 +1,331 @@
+گزارش Baseer Explorer 1.2.0
+جلسه: مستندسازی سامانه
+شناسه: BX-20261205171322
+شروع: 2026-12-05T17:13:22.384Z
+توقف: 2026-12-05T17:15:34.150Z
+صفحه‌ها: 9
+رویدادها: 69
+
+صفحات:
+1. همراه اول - Google Suche | https://www.google.com/search
+   کنترل‌ها: 93 | فرم‌ها: 2 | گروه‌های احتمالی: 0
+   - textarea /  | Suche | #ti6dpd
+   - div /  | Löschen | div.A8SBwf.aypyie > div.RNNXgb:nth-of-type(2) > div.SDkEP:nth-of-type(1) > div.dRYYxd:nth-of-type(3) > div.BKRPef:nth-of-type(1) > div.vOY7J.M2vV3
+   - div /  | Sprachsuche | div.A8SBwf.aypyie > div.RNNXgb:nth-of-type(2) > div.SDkEP:nth-of-type(1) > div.dRYYxd:nth-of-type(3) > div.ywK6Rd:nth-of-type(2) > div.fzj3ad:nth-of-type(1)
+   - div /  | Suche anhand von Bildern | div.A8SBwf.aypyie > div.RNNXgb:nth-of-type(2) > div.SDkEP:nth-of-type(1) > div.dRYYxd:nth-of-type(3) > div.ywK6Rd:nth-of-type(2) > div.etxtjc:nth-of-type(2)
+   - button / submit | Suche | div.NDnoQ.P3mIxe > form.tsf > div:nth-of-type(1) > div.A8SBwf.aypyie > div.RNNXgb:nth-of-type(2) > button.HZVG1b.Tg7LZd
+   - span /  | schließen Wähle aus, wozu du Feedback geben möchtest | div.A8SBwf.aypyie > div:nth-of-type(3) > div.UUbT9.EyBRub > div.RK9gM.ky4hfd:nth-of-type(2) > div.pbgWk > span.sGxpqd.z1asCe
+   - div /  |  | div.UUbT9.EyBRub > div.aajZCb:nth-of-type(4) > li.sbct.PZPZlf:nth-of-type(1) > div.eIPGRd > div.pcTkSc:nth-of-type(2) > div.lnnVSe
+   - div /  | Löschen | div:nth-of-type(3) > div.UUbT9.EyBRub > div.aajZCb:nth-of-type(4) > li.sbct.PZPZlf:nth-of-type(1) > div.eIPGRd > div.AQZ9Vd:nth-of-type(3)
+   - div /  |  | div.aajZCb:nth-of-type(4) > li.AB2Fdd:nth-of-type(2) > div.eIPGRd > div.ZDHp > div.kZtr1b:nth-of-type(1) > div.lnnVSe:nth-of-type(1)
+   - div /  | Mehr | div.aajZCb:nth-of-type(4) > li.AB2Fdd:nth-of-type(2) > div.eIPGRd > div.ZDHp > div.kZtr1b:nth-of-type(1) > div.MagqMc.U48fD:nth-of-type(2)
+   - div /  |  | div.UUbT9.EyBRub > div.aajZCb:nth-of-type(4) > li.IDVnvc.PZPZlf:nth-of-type(3) > div.cRV9hb > div.pcTkSc:nth-of-type(2) > div.lnnVSe
+   - div /  | Unangemessene Vervollständigungen melden | div:nth-of-type(1) > div.A8SBwf.aypyie > div:nth-of-type(3) > div.UUbT9.EyBRub > div:nth-of-type(5) > div.WzNHm.mWcf0e
+   - input / hidden | client | div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > form.tsf > div:nth-of-type(2) > input:nth-of-type(1)
+   - input / hidden | hs | div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > form.tsf > div:nth-of-type(2) > input:nth-of-type(2)
+   - input / hidden | sca_esv | div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > form.tsf > div:nth-of-type(2) > input:nth-of-type(3)
+   - input / hidden | sxsrf | div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > form.tsf > div:nth-of-type(2) > input:nth-of-type(4)
+   - input / hidden | ei | div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > form.tsf > div:nth-of-type(2) > input:nth-of-type(5)
+   - input / hidden | biw | span.LoygGf:nth-of-type(1) > div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > form.tsf > input:nth-of-type(1)
+   - input / hidden | bih | span.LoygGf:nth-of-type(1) > div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > form.tsf > input:nth-of-type(2)
+   - div /  | Einstellungen | #og-te
+   - div /  | Teilen | span.LoygGf:nth-of-type(1) > div.Xx7Mif.E5eFb > div.CvDJxb.YNk70c > div.NDnoQ.P3mIxe > div.Q3DXx.Efnghe > div.apFnFf:nth-of-type(2)
+   - a /  | Google-Apps | div.Q3DXx.Efnghe > div.uZkjhb:nth-of-type(3) > header.gb_y.gb_2d > div.gb_L.gb_Td:nth-of-type(1) > div.gb_D > a.gb_C
+   - div /  | Mehr | div.EDblX.JpOecb > div.h5JSWd:nth-of-type(1) > div.rQTE8b > div.beZ0tf:nth-of-type(1) > div:nth-of-type(8) > div.mTpL7c:nth-of-type(1)
+   - div /  | Suchfilter | #hdtb-tls
+   - div /  | Zurück | div.YNk70c:nth-of-type(1) > div.GG4mbd.mjAqnb > div.Xk7zJc > div.Lkwdxd.Gcxb4e > div.w4RcGe:nth-of-type(2) > div.pQXcHc.WVNiId
+   - div /  | Weiter | div.YNk70c:nth-of-type(1) > div.GG4mbd.mjAqnb > div.Xk7zJc > div.Lkwdxd.Gcxb4e > div.w4RcGe:nth-of-type(3) > div.pQXcHc.f6oksb
+   - button /  |  | div.bqHHPb.SWDl0d > div.fMHynf.Jb8vdb > div.PHj8of.J1AhHd > div.zp6Lyf.FpfXM > div.A66hff > button.Iy1nvd.SvoXfb:nth-of-type(1)
+   - button /  |  | div.bqHHPb.SWDl0d > div.fMHynf.Jb8vdb > div.PHj8of.J1AhHd > div.zp6Lyf.FpfXM > div.A66hff > button.vezEod.SvoXfb:nth-of-type(2)
+   - div /  |  | div.e9EfHf > div:nth-of-type(6) > div.GLcBOb > div > div > div.mTpL7c.HPvrce:nth-of-type(1)
+   - div /  | Beliebige Sprache | div.R0DW9c:nth-of-type(2) > div.vH6rvf.FJCJfd > div:nth-of-type(1) > div.XhWQv > div.UsmT1:nth-of-type(1) > div.mTpL7c.rNHry
+   - div /  | Beliebige Zeit | div.R0DW9c:nth-of-type(2) > div.vH6rvf.FJCJfd > div:nth-of-type(2) > div.XhWQv > div.UsmT1:nth-of-type(1) > div.mTpL7c.rNHry
+   - div /  | Zeitraum festlegen...Benutzerdefinierter ZeitraumVonBisLos | div:nth-of-type(2) > div.XhWQv > div.R0DW9c:nth-of-type(2) > div.vH6rvf.FJCJfd > div.XhWQv:nth-of-type(7) > div.sjVJQd.rNHry
+   - div /  |  | div.iXhQd > div > g-dialog > div > div.mcPPZ.nP0TDe:nth-of-type(2) > div.LjfRsf:nth-of-type(1)
+   - div /  | Schließen | g-dialog > div > div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.XkPfVc:nth-of-type(2)
+   - input / hidden | q | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(1)
+   - input / hidden | client | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(2)
+   - input / hidden | hs | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(3)
+   - input / hidden | sca_esv | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(4)
+   - input / hidden | sxsrf | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(5)
+   - input / hidden | source | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(6)
+   - input / hidden | tbs | #Nprac
+   - input / hidden | tbm | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(8)
+   - input / text | Von | #E5pkCf
+   - input / text | Bis | #xX2ctf
+   - div /  | Los | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > div.WE1idd.btku5b
+   - input / submit |  | div.mcPPZ.nP0TDe:nth-of-type(2) > span > div.qk7LXc.TUOsUe > div.sIIn2c:nth-of-type(3) > form.IoIyv > input:nth-of-type(11)
+   - div /  |  | div.iXhQd > div > g-dialog > div > div.mcPPZ.nP0TDe:nth-of-type(2) > div.LjfRsf:nth-of-type(2)
+   - div /  | Alle Ergebnisse | div.R0DW9c:nth-of-type(2) > div.vH6rvf.FJCJfd > div:nth-of-type(3) > div.XhWQv > div.UsmT1:nth-of-type(1) > div.mTpL7c.rNHry
+   - div /  | Informationen zu diesem Ergebnis | div.B6fmyf.byrV5b > div.csDOgf.BCF2pd:nth-of-type(2) > div > div.x3SAYd > span > div.MJ8UF.iTPLzd
+   - button /  | همراه اول (+4) – ähnliche Ergebnisse | div.n6owBd.awi2gc:nth-of-type(1) > span.WBgIic.Wg1cdb:nth-of-type(2) > span.NMq1me > span:nth-of-type(2) > span > button.vDOt8c.oy7Apc
+   - button /  | Wikipedia (+4) – ähnliche Ergebnisse | div > span.WBgIic.Wg1cdb > span.NMq1me > span:nth-of-type(2) > span > button.vDOt8c.oy7Apc
+   - button /  | Informationen zu diesem Ergebnis | #snui-atr-OkYUa-6_NLiIxc8Pkv2HiQY_86iopk_8
+   - button /  | Informationen zu diesem Ergebnis | #snui-atr-OkYUa-6_NLiIxc8Pkv2HiQY_86iopk_12
+   - button /  | Informationen zu diesem Ergebnis | #snui-atr-OkYUa-6_NLiIxc8Pkv2HiQY_86iopk_16
+   - button /  | Informationen zu diesem Ergebnis | #snui-atr-OkYUa-6_NLiIxc8Pkv2HiQY_86iopk_20
+   - button /  | Informationen zu diesem Ergebnis | #snui-atr-OkYUa-6_NLiIxc8Pkv2HiQY_86iopk_24
+   - button /  | Informationen zu diesem Ergebnis | #snui-atr-OkYUa-6_NLiIxc8Pkv2HiQY_86iopk_28
+   - button /  | Informationen zu diesem Ergebnis | #snui-atr-OkYUa-6_NLiIxc8Pkv2HiQY_86iopk_32
+   - div /  | Zurück | div:nth-of-type(4) > div.SZ6t8c.notranslate:nth-of-type(14) > div.mAGihe.WYczDe > div.NyIrK > div.LNSaYe:nth-of-type(2) > div.Ouuoge.zwvhLb:nth-of-type(2)
+   - div /  | Weiter | div:nth-of-type(4) > div.SZ6t8c.notranslate:nth-of-type(14) > div.mAGihe.WYczDe > div.NyIrK > div.LNSaYe:nth-of-type(2) > div.Ouuoge.zwvhLb:nth-of-type(3)
+   - button /  | Text kopieren | div > div.DBd2Wb.Sp063d:nth-of-type(1) > div.zkL70c:nth-of-type(2) > div.RkJvxe:nth-of-type(1) > div.YHsVn:nth-of-type(3) > button.bKxaof
+   - button /  | Teilen | div:nth-of-type(2) > div.OUQe0e > div.YHsVn:nth-of-type(2) > div:nth-of-type(1) > div.bQ0Yzc > button.eGAasd.v5jvsc
+   - button / button |  | div.YHsVn:nth-of-type(2) > div:nth-of-type(1) > div.bQ0Yzc > div:nth-of-type(4) > div.qacuz.Haco6c > button.jqVAid.RVppL:nth-of-type(1)
+   - button /  | Schließen | div.YHsVn:nth-of-type(2) > div:nth-of-type(1) > div.bQ0Yzc > div:nth-of-type(4) > div.qacuz.Haco6c > button.oZOOsc.RVppL:nth-of-type(2)
+   - button /  | Gute Antwort | div.DBd2Wb.Sp063d:nth-of-type(1) > div.zkL70c:nth-of-type(2) > div:nth-of-type(3) > div.UrecDd.Y8Vzlb > div.YHsVn:nth-of-type(1) > button.cEme7d.C29OMb
+   - button /  | Schlechte Antwort | div.DBd2Wb.Sp063d:nth-of-type(1) > div.zkL70c:nth-of-type(2) > div:nth-of-type(3) > div.UrecDd.Y8Vzlb > div.YHsVn:nth-of-type(2) > button.cEme7d.C29OMb
+   - div /  | Weitere Optionen für diese Antwort | div.DBd2Wb.Sp063d:nth-of-type(1) > div.zkL70c:nth-of-type(2) > div.YOTKvb:nth-of-type(4) > div:nth-of-type(2) > div.DBNuff > div.vqxIde.G6mAve:nth-of-type(1)
+   - button /  | Informationen zu dieser Antwort | div.PpHF4.uKznC:nth-of-type(2) > div.nSM9Ge > div > div.g2BWvb > div.LJ2Gr > button.Gy0ZYd
+   - button / button |  | div.CKgc1d:nth-of-type(1) > div:nth-of-type(2) > div.FkX2oe > div:nth-of-type(6) > div.qacuz.Haco6c > button.jqVAid.RVppL:nth-of-type(1)
+   - button /  | Schließen | div.CKgc1d:nth-of-type(1) > div:nth-of-type(2) > div.FkX2oe > div:nth-of-type(6) > div.qacuz.Haco6c > button.oZOOsc.RVppL:nth-of-type(2)
+   - div /  | Button „Mehr anzeigen“ der Übersicht mit KI | div:nth-of-type(2) > div:nth-of-type(1) > div.h7Tj7e.qIZtWc > div.lACQkd:nth-of-type(4) > div.zNsLfb > div.Jzkafd
+   - div /  | Warum sehe ich diese Werbung? | div.SePcAf > div.YzCcne:nth-of-type(1) > div.hdzaWe > div.EyBRub.jUja0e > span.Ztsnxd > div.YMEk9e.r2fjmd
+   - div /  |  | div.EyBRub.jUja0e > span.Ztsnxd > g-dialog > div > div.mcPPZ.nP0TDe:nth-of-type(2) > div.LjfRsf:nth-of-type(1)
+   - span /  | Zurück | span > div.qk7LXc.TUOsUe > g-dialog-content.bwXN0b.KYn1Oe > div.w4hKSe.gxMdVd:nth-of-type(1) > div > span.prytSd.I7Y2H
+   - span /  | Schließen | span > div.qk7LXc.TUOsUe > g-dialog-content.bwXN0b.KYn1Oe > div.w4hKSe.gxMdVd:nth-of-type(1) > span:nth-of-type(2) > span.cYONBc.NLkY2
+   - div /  |  | div.EyBRub.jUja0e > span.Ztsnxd > g-dialog > div > div.mcPPZ.nP0TDe:nth-of-type(2) > div.LjfRsf:nth-of-type(2)
+   - div /  | Informationen zu diesem Ergebnis | div.B6fmyf.byrV5b > div.csDOgf.BCF2pd:nth-of-type(2) > div > div.x3SAYd > span > div.MJ8UF.iTPLzd
+   - div /  | Informationen zu diesem Ergebnis | div.B6fmyf.byrV5b > div.csDOgf.BCF2pd:nth-of-type(2) > div > div.x3SAYd > span > div.MJ8UF.iTPLzd
+   - div /  | Informationen zu diesem Ergebnis | div.B6fmyf.byrV5b > div.csDOgf.BCF2pd:nth-of-type(2) > div > div.x3SAYd > span > div.MJ8UF.iTPLzd
+   - div /  | Informationen zu diesem Ergebnis | div.B6fmyf.byrV5b > div.csDOgf.BCF2pd:nth-of-type(2) > div > div.x3SAYd > span > div.MJ8UF.iTPLzd
+   - div /  | Informationen zu diesem Ergebnis | div.B6fmyf.byrV5b > div.csDOgf.BCF2pd:nth-of-type(2) > div > div.x3SAYd > span > div.MJ8UF.iTPLzd
+   - a /  | Frankfurt am Main - Laut deiner IP-Adresse | div.fbar.b2hzT:nth-of-type(2) > div.b0KoTc.B4GxFc > div.fbar.smiUbb > div > div.GNm3Qb.HDOrGf > a
+   - div /  | Standort aktualisieren | div.fbar.b2hzT:nth-of-type(2) > div.b0KoTc.B4GxFc > div.fbar.smiUbb > div > update-location.xSQxL.HDOrGf > div.VtPCGb
+   - div /  | Weitere Informationen | div.LH3wG > div.yK6jqe > div.b77HKf > div.rIxsve > g-snackbar-action.sHFNYd.AB4Wff > div.btku5b.FR7ZSc
+   - div /  | Feedback geben | div.SLPe5b > div.kEjm2c.fbar:nth-of-type(3) > span.B4GxFc > span.jFF8pd > div.Fx4vi.wHYlTd > div.mWcf0e:nth-of-type(1)
+   - button /  | Schließen | div.main.n48JGd:nth-of-type(3) > div.e9EfHf > div:nth-of-type(30) > div.iMlap > div.Rm2Avb:nth-of-type(1) > button.xjR8dd
+   - button /  | Link kopierenLink kopierenLink kopiert | div:nth-of-type(30) > div.iMlap > div.vZdNrc.eU87wf:nth-of-type(3) > div:nth-of-type(2) > div.mXZJrb:nth-of-type(1) > button.p7eiqf
+   - button /  | Facebook | div:nth-of-type(30) > div.iMlap > div.vZdNrc.eU87wf:nth-of-type(3) > div.km0gyc:nth-of-type(3) > div.EfSXq:nth-of-type(1) > button.oIdq8b
+   - button /  | Gmail | div:nth-of-type(30) > div.iMlap > div.vZdNrc.eU87wf:nth-of-type(3) > div.km0gyc:nth-of-type(3) > div.EfSXq:nth-of-type(2) > button.oIdq8b
+   - button /  | X | div:nth-of-type(30) > div.iMlap > div.vZdNrc.eU87wf:nth-of-type(3) > div.km0gyc:nth-of-type(3) > div.EfSXq:nth-of-type(3) > button.oIdq8b
+   - button /  | Threads | div:nth-of-type(30) > div.iMlap > div.vZdNrc.eU87wf:nth-of-type(3) > div.km0gyc:nth-of-type(3) > div.EfSXq:nth-of-type(4) > button.oIdq8b
+   - button /  | Reddit | div:nth-of-type(30) > div.iMlap > div.vZdNrc.eU87wf:nth-of-type(3) > div.km0gyc:nth-of-type(3) > div.EfSXq:nth-of-type(5) > button.oIdq8b
+   - button /  | WhatsApp | div:nth-of-type(30) > div.iMlap > div.vZdNrc.eU87wf:nth-of-type(3) > div.km0gyc:nth-of-type(3) > div.EfSXq:nth-of-type(6) > button.oIdq8b
+2. همراه اول - اولین و بزرگترین اپراتور تلفن همراه ایران و ارائه دهنده اینترنت پرسرعت 5G، 4.5G، 4G و 3G | https://mci.ir/
+   کنترل‌ها: 38 | فرم‌ها: 2 | گروه‌های احتمالی: 3
+   - span /  | Go to slide 1 | div.portlet-content-container > div.portlet-body > div.slider-container > div.dpco-main-slider.swiper:nth-of-type(2) > div.dpco-main-slider-pagination.swiper-pagination:nth-of-type(2) > span.swiper-pagination-bullet:nth-of-type(1)
+   - span /  | Go to slide 2 | div.portlet-content-container > div.portlet-body > div.slider-container > div.dpco-main-slider.swiper:nth-of-type(2) > div.dpco-main-slider-pagination.swiper-pagination:nth-of-type(2) > span.swiper-pagination-bullet.swiper-pagination-bullet-active:nth-of-type(2)
+   - span /  | Go to slide 3 | div.portlet-content-container > div.portlet-body > div.slider-container > div.dpco-main-slider.swiper:nth-of-type(2) > div.dpco-main-slider-pagination.swiper-pagination:nth-of-type(2) > span.swiper-pagination-bullet:nth-of-type(3)
+   - span /  | Go to slide 4 | div.portlet-content-container > div.portlet-body > div.slider-container > div.dpco-main-slider.swiper:nth-of-type(2) > div.dpco-main-slider-pagination.swiper-pagination:nth-of-type(2) > span.swiper-pagination-bullet:nth-of-type(4)
+   - span /  | Go to slide 5 | div.portlet-content-container > div.portlet-body > div.slider-container > div.dpco-main-slider.swiper:nth-of-type(2) > div.dpco-main-slider-pagination.swiper-pagination:nth-of-type(2) > span.swiper-pagination-bullet:nth-of-type(5)
+   - span /  | Go to slide 6 | div.portlet-content-container > div.portlet-body > div.slider-container > div.dpco-main-slider.swiper:nth-of-type(2) > div.dpco-main-slider-pagination.swiper-pagination:nth-of-type(2) > span.swiper-pagination-bullet:nth-of-type(6)
+   - span /  | Go to slide 7 | div.portlet-content-container > div.portlet-body > div.slider-container > div.dpco-main-slider.swiper:nth-of-type(2) > div.dpco-main-slider-pagination.swiper-pagination:nth-of-type(2) > span.swiper-pagination-bullet:nth-of-type(7)
+   - div /  | آغاز ثبت‌نام هفدهمین دوره کارآموزی همراه اول 14 آذر 1405 مشاهده | div.row > div.col-xs-12.col-sm-12 > div.news-slide-holder.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide:nth-of-type(2)
+   - div /  | همراه اول در صدر شاخص‌های بازار، پوشش‌دهی و خدمات ارتباطی کشور 14 آذر 1405 مشاهده | div.row > div.col-xs-12.col-sm-12 > div.news-slide-holder.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current:nth-of-type(3)
+   - div /  | شبکه همراه اول در ایلام پس از وقوع زمین‌لرزه بدون اختلال به فعالیت ادامه می‌دهد 10 آذر 1405 مشاهده | div.row > div.col-xs-12.col-sm-12 > div.news-slide-holder.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide:nth-of-type(4)
+   - div /  | خدمات دیجیتال همراه من توضیحات بیشتر | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide:nth-of-type(5)
+   - div /  | فعالسازی 5G توضیحات بیشتر | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.ga-link:nth-of-type(6)
+   - div /  | خرید بسته های اینترنت توضیحات بیشتر | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.ga-link:nth-of-type(7)
+   - div /  | همراه یار توضیحات بیشتر | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active:nth-of-type(8)
+   - div /  | اینترنت همراهی توضیحات بیشتر | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.ga-link:nth-of-type(9)
+   - div /  | انتقال اعتبار توضیحات بیشتر | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active:nth-of-type(10)
+   - button / button | 1 | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > ul.slick-dots > li:nth-of-type(1) > button
+   - button / button | 2 | div.newest_block_content > div.mci-overflow-hidden:nth-of-type(2) > div.clearfix.slick-initialized > ul.slick-dots > li.slick-active:nth-of-type(2) > button
+   - div /  | خرید سیم کارت | div.col-xs-12 > div.shop_block_content > div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current:nth-of-type(1)
+   - div /  | خرید بسته اینترنت | div.col-xs-12 > div.shop_block_content > div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active:nth-of-type(2)
+   - div /  | خرید مودم | div.col-xs-12 > div.shop_block_content > div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active:nth-of-type(3)
+   - div /  | هیچکس تنها نیست همراه اول همیشه در کنارشماست، برای ساختن آینده ای که در آن هیچکس تنها نیست... مشاهده ادامه مطلب | div.row > div.col-xs-12 > div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current:nth-of-type(1)
+   - div /  | رنگ، ساین و لوگوتایپ جدید آبی به عنوان نمادی از شفافیت، صداقت، و تحول، احساس اعتماد و نوآوری را به ارمغان می‌آورد. مشاهده ادامه مطلب | div.row > div.col-xs-12 > div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active:nth-of-type(2)
+   - div /  | داستان ریبرندینگ جوهره جدید برند ما، قدرت بخشی به دنیای فراگیر برای ارتباطی نامحدوداست. مشاهده ادامه مطلب | div.row > div.col-xs-12 > div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active:nth-of-type(3)
+   - div /  | هویت جدید در کاربرد رنگ ها و نشان جدید همراه اول همچون سفیری از دنیای فراگیر، بازتاب دهنده روح ارتباطات مدرن خواهد بود. مشاهده ادامه مطلب | div.row > div.col-xs-12 > div.slick-initialized.slick-slider > div.slick-list.draggable > div.slick-track > div.slick-slide.slick-active:nth-of-type(4)
+   - input / hidden | _com_liferay_portal_search_web_portlet_SearchPortlet_formDate | #_com_liferay_portal_search_web_portlet_SearchPortlet_formDate
+   - input / hidden | p_p_id | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(2)
+   - input / hidden | p_p_lifecycle | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(3)
+   - input / hidden | p_p_state | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(4)
+   - input / hidden | p_p_mode | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(5)
+   - input / hidden | p_p_col_id | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(6)
+   - input / hidden | p_p_col_pos | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(7)
+   - input / hidden | p_p_col_count | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(8)
+   - input / hidden | _com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(9)
+   - input / hidden | _com_liferay_portal_search_web_portlet_SearchPortlet_redirect | div.searchModal_content > div.search-input-holder:nth-of-type(1) > form.modal-search-form > div.dpco-serach-input-box > fieldset.input-container > input:nth-of-type(10)
+   - input / text | جستجو کنید | #_com_liferay_portal_search_web_portlet_SearchPortlet_keywords
+   - input / hidden | _com_liferay_portal_search_web_portlet_SearchPortlet_scope | #_com_liferay_portal_search_web_portlet_SearchPortlet_scope
+   - button / submit | پیدا کن | div.dpco-serach-input-box > fieldset.input-container > fieldset.fieldset.dpco-search-result-input-holder > div > div.lfr-ddm-field-group.lfr-ddm-field-group-inline:nth-of-type(2) > button.dpco-search-result-btn.btn-default
+3. فروشگاه همراه اول | https://shop.mci.ir/products/3/%D8%B3%DB%8C%D9%85%E2%80%8C%DA%A9%D8%A7%D8%B1%D8%AA
+   کنترل‌ها: 49 | فرم‌ها: 0 | گروه‌های احتمالی: 0
+   - button /  | ورود | app-navbar > app-desktop-nav-bar > nav.tw-h-\[68px\].tw-px-10 > div.tw-items-center.tw-gap-4:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | ثبت سفارش | div.tw-fixed.tw-w-\[390px\]:nth-of-type(1) > s-cart > div.tw-p-5.tw-pb-0 > div.tw-flex.tw-py-3:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - input / text |  | s-drop-down > ng-select.custom.sort-dropdown-panel > div.ng-select-container:nth-of-type(1) > div.ng-value-container:nth-of-type(1) > div.ng-input:nth-of-type(2) > input
+   - input / text |  | s-drop-down.tw-min-w-\[70px\] > ng-select.custom.custom-scroll > div.ng-select-container:nth-of-type(1) > div.ng-value-container:nth-of-type(1) > div.ng-input:nth-of-type(2) > input
+   - input / tel |  | app-product-filter > div.tw-flex.tw-flex-col:nth-of-type(2) > div.grid.g-16:nth-of-type(1) > s-search-number-input.ng-untouched.ng-pristine > div.tw-flex.tw-justify-between > input.tw-w-7.tw-h-10:nth-of-type(1)
+   - input / tel |  | app-product-filter > div.tw-flex.tw-flex-col:nth-of-type(2) > div.grid.g-16:nth-of-type(1) > s-search-number-input.ng-untouched.ng-pristine > div.tw-flex.tw-justify-between > input.tw-w-7.tw-h-10:nth-of-type(2)
+   - input / tel |  | app-product-filter > div.tw-flex.tw-flex-col:nth-of-type(2) > div.grid.g-16:nth-of-type(1) > s-search-number-input.ng-untouched.ng-pristine > div.tw-flex.tw-justify-between > input.tw-w-7.tw-h-10:nth-of-type(3)
+   - input / tel |  | app-product-filter > div.tw-flex.tw-flex-col:nth-of-type(2) > div.grid.g-16:nth-of-type(1) > s-search-number-input.ng-untouched.ng-pristine > div.tw-flex.tw-justify-between > input.tw-w-7.tw-h-10:nth-of-type(4)
+   - input / tel |  | app-product-filter > div.tw-flex.tw-flex-col:nth-of-type(2) > div.grid.g-16:nth-of-type(1) > s-search-number-input.ng-untouched.ng-pristine > div.tw-flex.tw-justify-between > input.tw-w-7.tw-h-10:nth-of-type(5)
+   - input / tel |  | app-product-filter > div.tw-flex.tw-flex-col:nth-of-type(2) > div.grid.g-16:nth-of-type(1) > s-search-number-input.ng-untouched.ng-pristine > div.tw-flex.tw-justify-between > input.tw-w-7.tw-h-10:nth-of-type(6)
+   - input / tel |  | app-product-filter > div.tw-flex.tw-flex-col:nth-of-type(2) > div.grid.g-16:nth-of-type(1) > s-search-number-input.ng-untouched.ng-pristine > div.tw-flex.tw-justify-between > input.tw-w-7.tw-h-10:nth-of-type(7)
+   - input / checkbox | دائمی | #\31 0POSTPAID
+   - input / checkbox | اعتباری | #\31 0PREPAID
+   - input / checkbox | انارستان | #\38 ANARESTAN
+   - input / checkbox | زمردی | #\38 EMERALD
+   - input / checkbox | عادی | #\38 NORMAL
+   - input / checkbox | ویژه جوانان | #\38 SPECIAL_YOUTH
+   - input / checkbox | دانشجویی | #\38 STUDENT
+   - input / checkbox | نوجوانان | #\38 TEENAGERS
+   - input / checkbox | فيروزه ای | #\38 TURQUOISE
+   - input / checkbox | عالی (سیم‌کارت‌های فیروزه‌ای درجه 1) | #\36 LEVEL1
+   - input / checkbox | خوب (سیم‌کارت‌های فیروزه‌ای درجه 2 و 3) | #\36 LEVEL2_3
+   - input / checkbox | معمولی (سایر سیم‌کارت‌ها) | #\36 NORMAL
+   - input / range |  | div.tw-flex.tw-flex-col:nth-of-type(9) > div > s-range-slider > div.tw-flex.tw-flex-col > mat-slider.mat-mdc-slider.mdc-slider > input.mdc-slider__input.mat-slider__right-input:nth-of-type(1)
+   - input / range |  | div.tw-flex.tw-flex-col:nth-of-type(9) > div > s-range-slider > div.tw-flex.tw-flex-col > mat-slider.mat-mdc-slider.mdc-slider > input.mdc-slider__input:nth-of-type(2)
+   - input / text |  | s-range-slider > div.tw-flex.tw-flex-col > div.tw-flex.tw-flex-row > s-input.ng-untouched.ng-pristine:nth-of-type(1) > div.input > input
+   - input / text |  | s-range-slider > div.tw-flex.tw-flex-col > div.tw-flex.tw-flex-row > s-input.ng-untouched.ng-pristine:nth-of-type(2) > div.input > input
+   - input / checkbox | بیشتر از 60 گیگابایت | #\35 1بیشتر\ از\ 60\ گیگابایت
+   - input / checkbox | بین 30 تا 60 گیگابایت | #\35 1بین\ 30\ تا\ 60\ گیگابایت
+   - input / checkbox | بین 5 تا 30 گیگابایت | #\35 1بین\ 5\ تا\ 30\ گیگابایت
+   - input / checkbox | کمتر از 5 گیگابایت | #\35 1کمتر\ از\ 5\ گیگابایت
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(1) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(2) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(3) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(4) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(5) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(6) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(7) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(8) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(9) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(10) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(11) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(12) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(13) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(14) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(15) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | افزودن به سبد خرید | div.tw-grid.tw-gap-y-3 > s-card-sim.tw-w-full:nth-of-type(16) > div.tw-flex.tw-flex-col > div.tw-px-4.md\:tw-px-0:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | قبلی | div.tw-basis-4\/5.tw-flex:nth-of-type(2) > div.tw-flex.tw-flex-col > s-pagination.tw-w-full.ng-untouched > div.tw-flex.tw-w-full > s-button:nth-of-type(1) > button.tw-flex.tw-rounded-lg
+   - button /  | بعدی | div.tw-basis-4\/5.tw-flex:nth-of-type(2) > div.tw-flex.tw-flex-col > s-pagination.tw-w-full.ng-untouched > div.tw-flex.tw-w-full > s-button:nth-of-type(2) > button.tw-flex.tw-rounded-lg
+4. deviceid_sharing | https://static1.intrack.ir/api/web/download/sdk/v1/device.html
+   کنترل‌ها: 0 | فرم‌ها: 0 | گروه‌های احتمالی: 0
+5. Mediaad Cookie Broadcaster | https://mediacdn.mediaad.org/static/fingerprint.html
+   کنترل‌ها: 0 | فرم‌ها: 0 | گروه‌های احتمالی: 0
+6. فروشگاه همراه اول | https://shop.mci.ir/products/44/modem
+   کنترل‌ها: 15 | فرم‌ها: 0 | گروه‌های احتمالی: 0
+   - button /  | ورود | app-navbar > app-desktop-nav-bar > nav.tw-h-\[68px\].tw-px-10 > div.tw-items-center.tw-gap-4:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | ثبت سفارش | div.tw-fixed.tw-w-\[390px\]:nth-of-type(1) > s-cart > div.tw-p-5.tw-pb-0 > div.tw-flex.tw-py-3:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - input / text |  | s-drop-down > ng-select.custom.sort-dropdown-panel > div.ng-select-container:nth-of-type(1) > div.ng-value-container:nth-of-type(1) > div.ng-input:nth-of-type(2) > input
+   - input / checkbox | همراه اول | #-\31 41
+   - input / checkbox | زد تی ای | #-\31 4182
+   - input / checkbox | گریتن | #-\31 4183
+   - input / checkbox | همراه ‌اول | #-\31 51
+   - input / checkbox | ایرانیان داده پردازهمراه | #-\31 5121
+   - input / checkbox | 4.5G | #\32 214\.5G
+   - input / checkbox | 4G | #\32 214G
+   - input / checkbox | 5G | #\32 215G
+   - input / range |  | div.tw-flex.tw-flex-col:nth-of-type(9) > div > s-range-slider > div.tw-flex.tw-flex-col > mat-slider.mat-mdc-slider.mdc-slider > input.mdc-slider__input.mat-slider__right-input:nth-of-type(1)
+   - input / range |  | div.tw-flex.tw-flex-col:nth-of-type(9) > div > s-range-slider > div.tw-flex.tw-flex-col > mat-slider.mat-mdc-slider.mdc-slider > input.mdc-slider__input:nth-of-type(2)
+   - input / text |  | s-range-slider > div.tw-flex.tw-flex-col > div.tw-flex.tw-flex-row > s-input.ng-untouched.ng-pristine:nth-of-type(1) > div.input > input
+   - input / text |  | s-range-slider > div.tw-flex.tw-flex-col > div.tw-flex.tw-flex-row > s-input.ng-untouched.ng-pristine:nth-of-type(2) > div.input > input
+7. فروشگاه همراه اول | https://shop.mci.ir/product/modem/1357878/-%D9%85%D9%88%D8%AF%D9%85-%D8%B1%D9%88%D9%85%DB%8C%D8%B2%DB%8C-5G-%D9%85%D8%AF%D9%84-ZTE-G5TS-Pro
+   کنترل‌ها: 16 | فرم‌ها: 0 | گروه‌های احتمالی: 0
+   - button /  | ورود | app-navbar > app-desktop-nav-bar > nav.tw-h-\[68px\].tw-px-10 > div.tw-items-center.tw-gap-4:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | ثبت سفارش | div.tw-fixed.tw-w-\[390px\]:nth-of-type(1) > s-cart > div.tw-p-5.tw-pb-0 > div.tw-flex.tw-py-3:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | مشاهده همه ویژگی‌ها | div.tw-flex.tw-flex-col:nth-of-type(1) > div.tw-w-full > app-product-primary-specification > div.tw-flex.tw-flex-col > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-gap-x-3:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-gap-x-3:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | مشاهده سبد خرید | div.tw-flex.tw-flex-col > div.tw-flex.md\:tw-flex-col:nth-of-type(6) > div.tw-flex.tw-gap-x-3:nth-of-type(2) > div.tw-w-full > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-w-full.tw-flex:nth-of-type(3) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-w-full.tw-flex:nth-of-type(3) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - div /  | مشخصات فنی | #mat-tab-group-0-label-0
+   - div /  | معرفی محصول | #mat-tab-group-0-label-1
+   - button /  | نمایش همه | mat-tab-body.mat-mdc-tab-body.mat-mdc-tab-body-active:nth-of-type(1) > div.mat-mdc-tab-body-content.mat-tab-body-content-can-animate > app-product-specification > div.tw-flex.tw-flex-col > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-gap-x-3:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-gap-x-3:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | مشاهده سبد خرید | div.tw-p-4.tw-border-gray-300 > div.tw-flex.md\:tw-flex-col:nth-of-type(4) > div.tw-flex.tw-gap-x-3:nth-of-type(2) > div.tw-w-full > s-button > button.tw-flex.tw-rounded-lg
+8. فروشگاه همراه اول | https://shop.mci.ir/cart
+   کنترل‌ها: 13 | فرم‌ها: 0 | گروه‌های احتمالی: 0
+   - button /  | ورود | app-navbar > app-desktop-nav-bar > nav.tw-h-\[68px\].tw-px-10 > div.tw-items-center.tw-gap-4:nth-of-type(2) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | ثبت سفارش | div.tw-fixed.tw-w-\[390px\]:nth-of-type(1) > s-cart > div.tw-p-5.tw-pb-0 > div.tw-flex.tw-py-3:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | ثبت ‌سفارش | div.tw-w-full.md\:tw-max-w-\[320px\]:nth-of-type(2) > s-summary-card > div.tw-flex.tw-px-5 > div.tw-flex.tw-flex-col:nth-of-type(4) > s-button > button.tw-flex.tw-rounded-lg
+   - input / tel |  | div.tw-flex.tw-flex-col:nth-of-type(2) > div:nth-of-type(2) > app-otp-input.ng-untouched.ng-pristine > div.tw-flex.tw-flex-col > div.tw-flex.tw-justify-center > input.tw-w-full.tw-h-14:nth-of-type(1)
+   - input / tel |  | div.tw-flex.tw-flex-col:nth-of-type(2) > div:nth-of-type(2) > app-otp-input.ng-untouched.ng-pristine > div.tw-flex.tw-flex-col > div.tw-flex.tw-justify-center > input.tw-w-full.tw-h-14:nth-of-type(2)
+   - input / tel |  | div.tw-flex.tw-flex-col:nth-of-type(2) > div:nth-of-type(2) > app-otp-input.ng-untouched.ng-pristine > div.tw-flex.tw-flex-col > div.tw-flex.tw-justify-center > input.tw-w-full.tw-h-14:nth-of-type(3)
+   - input / tel |  | div.tw-flex.tw-flex-col:nth-of-type(2) > div:nth-of-type(2) > app-otp-input.ng-untouched.ng-pristine > div.tw-flex.tw-flex-col > div.tw-flex.tw-justify-center > input.tw-w-full.tw-h-14:nth-of-type(4)
+   - input / tel |  | div.tw-flex.tw-flex-col:nth-of-type(2) > div:nth-of-type(2) > app-otp-input.ng-untouched.ng-pristine > div.tw-flex.tw-flex-col > div.tw-flex.tw-justify-center > input.tw-w-full.tw-h-14:nth-of-type(5)
+   - button /  | ورود | app-dialog-or-bottom-sheet-container.mat-mdc-dialog-component-host > app-login-dialog > div.tw-flex.tw-flex-col:nth-of-type(2) > div:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+9. فروشگاه همراه اول | https://shop.mci.ir/checkout/products-shipping
+   کنترل‌ها: 7 | فرم‌ها: 0 | گروه‌های احتمالی: 0
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | ثبت سفارش | div.tw-fixed.tw-w-\[390px\]:nth-of-type(1) > s-cart > div.tw-p-5.tw-pb-0 > div.tw-flex.tw-py-3:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(1) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  |  | div.tw-flex.tw-justify-end:nth-of-type(2) > s-product-counter > div.tw-border-gray-300.tw-flex > div.\!tw-h-6.\!tw-w-6:nth-of-type(3) > s-button > button.tw-flex.tw-rounded-lg
+   - button /  | ثبت سفارش | div.tw-w-full.md\:tw-max-w-\[320px\]:nth-of-type(2) > s-summary-card > div.tw-flex.tw-px-5 > div.tw-flex.tw-flex-col:nth-of-type(8) > s-button > button.tw-flex.tw-rounded-lg
+   - input / checkbox | ثبت سفارش شما به منزله‌ی پذیرش قوانین خرید از فروشگاه اینترنتی همراه اول است. | #mat-mdc-checkbox-0-input
+
+یادداشت‌ها:
+
+رویدادها:
+1. click | https://www.google.com/search | همراه اول - اولین و بزرگترین اپراتور تلفن همراه ایران و ارائه دهنده ... همراه اول https://mci.ir
+2. dynamic_ui | https://www.google.com/search | Wähle aus, wozu du Feedback geben möchtest
+3. dynamic_ui | https://www.google.com/search | div.A8SBwf.aypyie > div:nth-of-type(3) > div.UUbT9.EyBRub > div.aajZCb:nth-of-type(4) > div.OBMEnb:nth-of-type(3) > ul.G43f7e
+4. dynamic_ui | https://www.google.com/search | Benutzerdefinierter ZeitraumVonBisLos
+5. dynamic_ui | https://www.google.com/search | Weitere Informationen
+6. dynamic_ui | https://www.google.com/search | Mein Anzeigen-Center
+7. dynamic_ui | https://www.google.com/search | spch
+8. dynamic_ui | https://www.google.com/search | div > span > g-dialog > div > div.mcPPZ.yMNJR:nth-of-type(2) > div.qk7LXc.TUOsUe
+9. dynamic_ui | https://www.google.com/search | Teilen
+10. dynamic_ui | https://mci.ir/ | شبکه همراه اول در ایلام پس از وقوع زمین‌لرزه بدون اختلال به فعالیت ادامه می‌دهد 10 آذر 1405 مشاهده آغاز ثبت‌نام هفدهمین دوره کارآموزی همراه اول 14 آذر 1405 مشاهده همراه اول در صدر 
+11. dynamic_ui | https://mci.ir/ | خرید بسته های اینترنت توضیحات بیشتر همراه یار توضیحات بیشتر اینترنت همراهی توضیحات بیشتر انتقال اعتبار توضیحات بیشتر خدمات دیجیتال همراه من توضیحات بیشتر فعالسازی 5G توضیحات بیشتر 
+12. dynamic_ui | https://mci.ir/ | خرید سیم کارت خرید بسته اینترنت خرید مودم
+13. dynamic_ui | https://mci.ir/ | هیچکس تنها نیست همراه اول همیشه در کنارشماست، برای ساختن آینده ای که در آن هیچکس تنها نیست... مشاهده ادامه مطلب رنگ، ساین و لوگوتایپ جدید آبی به عنوان نمادی از شفافیت، صداقت، و تحو
+14. dynamic_ui | https://mci.ir/ | بیشترین عناوین جستجو شده بیشترین عناوین جستجو شده اینترنت فعالسازی اینترنت شارژ اضطراری همراه من
+15. click | https://mci.ir/ | سیمکارت زمرد
+16. dynamic_ui | https://mci.ir/ | شبکه همراه اول در ایلام پس از وقوع زمین‌لرزه بدون اختلال به فعالیت ادامه می‌دهد 10 آذر 1405 مشاهده آغاز ثبت‌نام هفدهمین دوره کارآموزی همراه اول 14 آذر 1405 مشاهده همراه اول در صدر 
+17. dynamic_ui | https://mci.ir/ | خرید بسته های اینترنت توضیحات بیشتر همراه یار توضیحات بیشتر اینترنت همراهی توضیحات بیشتر انتقال اعتبار توضیحات بیشتر خدمات دیجیتال همراه من توضیحات بیشتر فعالسازی 5G توضیحات بیشتر 
+18. click | https://shop.mci.ir/products/3/%D8%B3%DB%8C%D9%85%E2%80%8C%DA%A9%D8%A7%D8%B1%D8%AA | مودم
+19. click | https://shop.mci.ir/products/44/modem | مودم رومیزی 5G مدل ZTE G5TS Pro 466,090,000 ریال
+20. click | https://shop.mci.ir/product/modem/1357878/-%D9%85%D9%88%D8%AF%D9%85-%D8%B1%D9%88%D9%85%DB%8C%D8%B2%DB%8C-5G-%D9%85%D8%AF%D9%84-ZTE-G5TS-Pro | افزودن به سبد
+21. click | https://shop.mci.ir/product/modem/1357878/-%D9%85%D9%88%D8%AF%D9%85-%D8%B1%D9%88%D9%85%DB%8C%D8%B2%DB%8C-5G-%D9%85%D8%AF%D9%84-ZTE-G5TS-Pro | مشاهده سبد خرید
+22. click | https://shop.mci.ir/cart | ثبت ‌سفارش
+23. dynamic_ui | https://shop.mci.ir/cart | ورود شماره موبایل برای تکمیل سفارش، لطفا شماره موبایل خود را وارد نمایید دریافت رمز یکبار مصرف
+24. field_change | https://shop.mci.ir/cart | 09** - *** - ****
+25. field_change | https://shop.mci.ir/cart | 09** - *** - ****
+26. field_change | https://shop.mci.ir/cart | 09** - *** - ****
+27. click | https://shop.mci.ir/cart | دریافت رمز یکبار مصرف
+28. dynamic_ui | https://shop.mci.ir/cart | ورود کد تایید ارسالی کد ۵ رقمی ارسال شده به شماره 09182608804 را وارد نمایید. تغییر شماره ورود ارسال کد تا 01:59
+29. field_change | https://shop.mci.ir/cart | 
+30. field_change | https://shop.mci.ir/cart | 
+31. field_change | https://shop.mci.ir/cart | 
+32. field_change | https://shop.mci.ir/cart | 
+33. field_change | https://shop.mci.ir/cart | 
+34. field_change | https://shop.mci.ir/cart | 
+35. field_change | https://shop.mci.ir/cart | 
+36. field_change | https://shop.mci.ir/cart | 
+37. field_change | https://shop.mci.ir/cart | 
+38. field_change | https://shop.mci.ir/cart | 
+39. field_change | https://shop.mci.ir/cart | 
+40. field_change | https://shop.mci.ir/cart | 
+41. field_change | https://shop.mci.ir/cart | 
+42. field_change | https://shop.mci.ir/cart | 
+43. field_change | https://shop.mci.ir/cart | 
+44. field_change | https://shop.mci.ir/cart | 
+45. field_change | https://shop.mci.ir/cart | 
+46. field_change | https://shop.mci.ir/cart | 
+47. field_change | https://shop.mci.ir/cart | 
+48. field_change | https://shop.mci.ir/cart | 
+49. field_change | https://shop.mci.ir/cart | 
+50. field_change | https://shop.mci.ir/cart | 
+51. field_change | https://shop.mci.ir/cart | 
+52. dynamic_ui | https://shop.mci.ir/checkout/products-shipping | اطلاعات تحویل گیرنده اطلاعات نشانی مرسوله به این نشانی ارسال خواهد شد. استان شهر محله کد پستی کد پستی باید منطبق بر نشانی باشد. مشخصات تحویل‌گیرنده تحویل‌گیرنده سفارش خودم هستم. نا
+53. field_change | https://shop.mci.ir/checkout/products-shipping | نشانی
+54. field_change | https://shop.mci.ir/checkout/products-shipping | نشانی
+55. field_change | https://shop.mci.ir/checkout/products-shipping | استان
+56. dynamic_ui | https://shop.mci.ir/checkout/products-shipping | استان
+57. dynamic_ui | https://shop.mci.ir/checkout/products-shipping | اطلاعات تحویل گیرنده اطلاعات نشانی مرسوله به این نشانی ارسال خواهد شد. استان شهر محله کد پستی کد پستی باید منطبق بر نشانی باشد. مشخصات تحویل‌گیرنده تحویل‌گیرنده سفارش خودم هستم. نا
+58. field_change | https://shop.mci.ir/checkout/products-shipping | محله
+59. field_change | https://shop.mci.ir/checkout/products-shipping | کد پستی
+60. field_change | https://shop.mci.ir/checkout/products-shipping | نام
+61. field_change | https://shop.mci.ir/checkout/products-shipping | نام خانوادگی
+62. field_change | https://shop.mci.ir/checkout/products-shipping | کد ملی
+63. field_change | https://shop.mci.ir/checkout/products-shipping | کد ملی
+64. field_change | https://shop.mci.ir/checkout/products-shipping | تاریخ تولد
+65. field_change | https://shop.mci.ir/checkout/products-shipping | تاریخ تولد
+66. field_change | https://shop.mci.ir/checkout/products-shipping | شماره موبایل
+67. click | https://shop.mci.ir/checkout/products-shipping | ثبت اطلاعات
+68. field_change | https://shop.mci.ir/checkout/products-shipping | شماره موبایل
+69. dynamic_ui | https://shop.mci.ir/checkout/products-shipping | اطلاعات تحویل گیرنده اطلاعات نشانی مرسوله به این نشانی ارسال خواهد شد. استان شهر محله کد پستی کد پستی نامعتبر است. مشخصات تحویل‌گیرنده تحویل‌گیرنده سفارش خودم هستم. نام نام خانوادگ
