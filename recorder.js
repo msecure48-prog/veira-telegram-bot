@@ -207,7 +207,7 @@ function scan(){
   if(el.__bx130Sig===signature)continue;
   el.__bx130Sig=signature;
   send({type:"dynamic_ui",at:stamp(),...pathOf(location.href),selector:selector(el),role:compact(el.getAttribute("role"),50),
-   label:formLabel(el)||textLabel(el),controls:found,forms:customFormGroups().filter(f=>el.contains(document.querySelector(f.selector)||null))});
+   label:formLabel(el)||textLabel(el),controls:found,forms:fieldControls(el).length>=2?[describeForm(el,"dialog_form_group")]:[]});
  }
 }
 try{
