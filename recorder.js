@@ -61,19 +61,23 @@ function rawControls(root=document){
  walk(root);return found;
 }
 function isSensitiveField(el){
- const type=String(el?.getAttribute?.("type")||"").toLowerCase();
- const signature=[
-  type,el?.getAttribute?.("name"),el?.id,el?.getAttribute?.("placeholder"),
-  el?.getAttribute?.("autocomplete"),el?.getAttribute?.("aria-label"),
-  el?.getAttribute?.("title"),el?.getAttribute?.("aria-labelledby"),textLabel(el)
- ].filter(Boolean).join(" ").toLowerCase();
- const pattern=/(password|passwd|passcode|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?id|national.?code|nationalcode|کد.?ملی|identity.?number|identifier.?num|شماره.?شناسنامه|سریال.?شناسنامه|card.?number|شماره.?کارت|cvv|cvc|security.?code|mobile|phone|telephone|موبایل|تلفن|شماره.?همراه|postal.?code|zip.?code|کد.?پستی|birth.?date|date.?of.?birth|تاریخ.?تولد|address|نشانی|آدرس|email|ایمیل|first.?name|last.?name|full.?name|نام.?خانوادگی|نام)/i;
- return type==="password"||type==="tel"||type==="email"||pattern.test(signature);
-}
-function hasFieldIdentity(el){
- return !!(el?.getAttribute?.("name")||el?.id||el?.getAttribute?.("placeholder")||
-  el?.getAttribute?.("aria-label")||el?.getAttribute?.("aria-labelledby")||
-  el?.getAttribute?.("title")||textLabel(el));
+ if(!el)return false;
+ const tag=el.tagName||"",type=(el.getAttribute?.("type")||"").toLowerCase();
+ const name=el.getAttribute?.("name")||"",id=el.id||"",placeholder=el.getAttribute?.("placeholder")||"";
+ const autocomplete=el.getAttribute?.("autocomplete")||"",aria=el.getAttribute?.("aria-label")||"";
+ const label=textLabel(el);
+ const signature=[type,name,id,placeholder,autocomplete,aria,label].join(" ").toLowerCase();
+ const sensitivePattern=/(pass(word)?|رمز|گذرواژه|otp|one.?time|verification.?code|کد.?تایید|کد.?تأیید|captcha|کد.?امنیتی|national.?((id)|(code))|national[_ -]?code|کد\s*ملی|کدملی|شناسه.?ملی|شماره.?ملی|card.?number|شماره.?کارت|cvv|cvc|security.?code|mobile|phone|telephone|(^|\W)tel(\W|$)|موبایل|تلفن|شماره.?همراه|postal.?code|zip.?code|کد.?پستی|birth.?date|date.?of.?birth|تاریخ.?تولد|address|نشانی|آدرس|email|ایمیل|first.?name|last.?name|full.?name|نام.?خانوادگی|نام|username|user.?id|personnel|پرسنلی|شماره.?کارمند|استان|شهر|محل.?سکونت)/i;
+ if(sensitivePattern.test(signature))return true;
+ if(/^(checkbox|radio)$/i.test(type))return true;
+ const editable=/^(INPUT|TEXTAREA|SELECT)$/.test(tag)||el.isContentEditable||["textbox","combobox"].includes(el.getAttribute?.("role"));
+ if(!editable)return false;
+ const generic=/^(input|field|text|number|email|password|select|textarea|_r_[a-z0-9]+|[0-9]+)$/i;
+ const meaningful=[name,id,aria,autocomplete].some(v=>String(v).trim()&&!generic.test(String(v).trim()));
+ const usefulPlaceholder=String(placeholder).trim()&&!/^(مثال|example|وارد کنید|enter|انتخاب کنید)[:： ]*([0-9۰-۹]*)$/i.test(String(placeholder).trim());
+ const associatedLabel=!!(el.labels&&el.labels.length)||!!el.closest?.("label")||!!el.getAttribute?.("aria-labelledby");
+ if(!meaningful&&!usefulPlaceholder&&!associatedLabel)return true;
+ return false;
 }
 function info(el){
  const x={tag:el.tagName.toLowerCase(),type:compact(el.getAttribute("type"),40),name:compact(el.getAttribute("name"),100),
@@ -161,7 +165,9 @@ function inferredSubmitGroups(){
 function snapshot(reason){
  const u=pathOf(location.href);
  const forms=[...document.forms].slice(0,80).map(f=>describeForm(f,"html_form"));
- const custom=customFormGroups(),inferred=inferredSubmitGroups();
+ const custom=customFormGroups(),inferredRaw=inferredSubmitGroups();
+ const formSignature=f=>(f.fields||[]).map(x=>x.selector).sort().join("|");
+ const inferred=inferredRaw.filter(f=>!custom.some(c=>c.selector===f.selector||(formSignature(c)&&formSignature(c)===formSignature(f))));
  const nav=[...document.querySelectorAll("nav,[role=navigation],[role=menu],header")].slice(0,40).map(n=>({
   selector:selector(n),label:formLabel(n)||textLabel(n),
   items:[...n.querySelectorAll("a,button,[role=menuitem],[role=tab]")].slice(0,120).map(x=>({
@@ -205,14 +211,14 @@ document.addEventListener("input",ev=>{
  const type=(el.getAttribute("type")||"text").toLowerCase();
  if(["hidden","file","button","submit","reset","password"].includes(type)||isSensitiveField(el)||!hasFieldIdentity(el))return;
  const old=pendingInputs.get(el);if(old)clearTimeout(old);
- const timer=setTimeout(()=>{pendingInputs.delete(el);sendFieldChange(el,"input");},650);
+ const timer=setTimeout(()=>{pendingInputs.delete(el);sendFieldChange(el,"input");},1000);
  pendingInputs.set(el,timer);
 },true);
 document.addEventListener("change",ev=>{
  const el=ev.target;if(!el||!/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)||isSensitiveField(el)||!hasFieldIdentity(el))return;
  const pending=pendingInputs.get(el);
  if(pending){clearTimeout(pending);pendingInputs.delete(el);sendFieldChange(el,"input+change");return;}
- if(Date.now()-(lastFieldEvent.get(el)||0)<900)return;
+ if(Date.now()-(lastFieldEvent.get(el)||0)<1300)return;
  sendFieldChange(el,"change");
 },true);
 document.addEventListener("keydown",ev=>{
@@ -275,5 +281,5 @@ let last=location.href;
 const route=()=>{if(last!==location.href){last=location.href;send({type:"route_change",at:stamp(),...pathOf(location.href)});setTimeout(()=>snapshot("route_change"),500);}};
 for(const m of ["pushState","replaceState"]){try{const old=history[m];history[m]=function(){const r=old.apply(this,arguments);setTimeout(route,0);return r;};}catch(_){}}
 addEventListener("popstate",route);addEventListener("hashchange",route);
-snapshot("initial_load");setTimeout(()=>{scan();snapshot("settled_after_load");},1400);
+snapshot("initial_load");setTimeout(()=>{scan();snapshot("settled_after_load");},1800);setTimeout(()=>{scan();snapshot("late_dynamic_content");},4500);
 })();
