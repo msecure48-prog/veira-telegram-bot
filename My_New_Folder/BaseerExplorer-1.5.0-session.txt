@@ -1,0 +1,115 @@
+گزارش Baseer Explorer 1.5.0
+جلسه: مستندسازی سامانه
+شناسه: BX-20261205180402
+شروع: 2026-12-05T18:04:02.691Z
+توقف: 2026-12-05T18:05:15.592Z
+صفحه‌ها: 2
+رویدادها: 4
+
+صفحات:
+1. سامانه فروش خودرو | سایپا | https://saipa.iranecar.com/ca/profile
+   کنترل‌ها: 69 | فرم‌های استاندارد: 0 | فرم‌های سفارشی: 0 | فرم‌های تخمینی: 0
+   - a /  | سامانه فروش محصولات گروه خودروسازی سایپا | #header_co_link
+   - a /  | خانه | #header_home_link
+   - a /  | منتخبین قرعه‌کشی | body > div > div.ca-container > header.flex-center > div.menu-bar.container:nth-of-type(1) > div.menu-items:nth-of-type(1) > a:nth-of-type(2)
+   - a /  | واریز وجه قرعه کشی | #header_purchase_link
+   - a /  | تکمیل ثبت نام وکالتی | #header_circulation_link
+   - button /  | مسلم پارسه پنل کاربری واریز وجه منتخبین تکمیل ثبت نام وکالتی منتخبین قرعه‌کشی خروج | #header_menu_button
+   - a /  | پنل کاربری | div.menu-bar.container:nth-of-type(1) > div.left-side:nth-of-type(2) > button.sign > div.user-menu-bar > ul > li:nth-of-type(1) > a
+   - a /  | واریز وجه منتخبین | div.menu-bar.container:nth-of-type(1) > div.left-side:nth-of-type(2) > button.sign > div.user-menu-bar > ul > li:nth-of-type(2) > a
+   - a /  | تکمیل ثبت نام وکالتی | div.menu-bar.container:nth-of-type(1) > div.left-side:nth-of-type(2) > button.sign > div.user-menu-bar > ul > li:nth-of-type(3) > a
+   - a /  | منتخبین قرعه‌کشی | div.menu-bar.container:nth-of-type(1) > div.left-side:nth-of-type(2) > button.sign > div.user-menu-bar > ul > li:nth-of-type(4) > a
+   - button / button | بستن | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(1)
+   - button / button | راهنمای خرید | div:nth-of-type(2) > div.modal-container.hide > div.modal-box.-modal:nth-of-type(2) > div.modal-body:nth-of-type(2) > div.announce-items > div.announce-footer:nth-of-type(2) > button.btn.ripple:nth-of-type(2)
+   - a /  | داشبورد | div > div.ca-container > div.container > div.client-area-container > ul.ca-side-bar > li:nth-of-type(1) > a
+   - a /  | ویرایش حساب کاربری | div.container > div.client-area-container > ul.ca-side-bar > li.arrowTop:nth-of-type(2) > ul > li:nth-of-type(1) > a.router-link-active.router-link-exact-active
+   - a /  | تغییر کلمه عبور | div.container > div.client-area-container > ul.ca-side-bar > li.arrowTop:nth-of-type(2) > ul > li:nth-of-type(2) > a
+   - a /  | سوابق ثبت نام ها و پرداخت ها | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(3) > ul > li > a
+   - a /  | تسویه چک برگشتی | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(4) > ul > li:nth-of-type(1) > a
+   - a /  | پرداخت ودیعه | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(4) > ul > li:nth-of-type(2) > a
+   - a /  | پرداخت دعوتنامه | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(4) > ul > li:nth-of-type(3) > a
+   - a /  | تسویه زودتر از موعد | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(4) > ul > li:nth-of-type(4) > a
+   - a /  | درخواست تحویل حضوری | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(5) > ul > li:nth-of-type(1) > a
+   - a /  | تائید تخصیص خودرو | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(5) > ul > li:nth-of-type(2) > a
+   - a /  | ویرایش خودرو متقاضیان | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(5) > ul > li:nth-of-type(3) > a
+   - a /  | تغییر رنگ و مدل | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(5) > ul > li:nth-of-type(4) > a
+   - a /  | درخواست سند المثتی | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(5) > ul > li:nth-of-type(5) > a
+   - a /  | انتخاب نمایندگی برای پذیرش مشتریان | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(5) > ul > li:nth-of-type(6) > a
+   - a /  | ثبت VIN خودروی فرسوده | div.container > div.client-area-container > ul.ca-side-bar > li.arrowDown:nth-of-type(5) > ul > li:nth-of-type(7) > a
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(1) > div.input-item > input.green
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(2) > div.input-item > input.green
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(3) > div.input-item > input.green
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(4) > div.input-item > input.ltr.green
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(5) > div.input-item > input.ltr.green
+   - input / text | مثال: 123456 | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(6) > div.input-item > input.ltr.green
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(7) > div.select-item > select
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(8) > div.select-item > select
+   - input / text | vpd-340624 | #vpd-340624
+   - input / text | vpd-503129 | #vpd-503129
+   - input / radio | آقا | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div.grid-item-wide.minw-200:nth-of-type(11) > label:nth-of-type(1) > input
+   - input / radio | خانم | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div.grid-item-wide.minw-200:nth-of-type(11) > label:nth-of-type(2) > input
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(12) > div.select-item > select
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(13) > div.select-item > select
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(14) > div.select-item > select
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(1) > div.panel-body.dashboard-container:nth-of-type(3) > div:nth-of-type(15) > div.select-item > select
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(2) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(1) > div.select-item > select
+   - select /  |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(2) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(2) > div.select-item > select
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(2) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(3) > div.input-item > input.ltr.green
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(2) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(4) > div.input-item > input.ltr.green
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(2) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(5) > div.input-item > input.ltr.green
+   - input / number |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(2) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(6) > div.input-item > input.ltr.green
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(2) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(7) > div.input-item > input.ltr.green
+   - input / text | IR ورود اعداد شماره شبا بدون فاصله، خط تیره و | div.client-area-context > div > div.profile-page.panel:nth-of-type(3) > div.panel-body.dashboard-container:nth-of-type(2) > div.w-50-100 > div.input-item > input.ltr.red
+   - input / checkbox | متعهد می شوم شماره شبا وارد شده به نام اینجانب مسلم پارسه می باشد. | #acceptIban
+   - input / text |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(4) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(1) > div.input-item > input.ltr.green
+   - input / tel | با کد شهر،مثال 02122334455 | div.client-area-context > div > div.profile-page.panel:nth-of-type(4) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(2) > div.input-item > input.ltr.green
+   - input / email |  | div.client-area-context > div > div.profile-page.panel:nth-of-type(4) > div.panel-body.dashboard-container:nth-of-type(2) > div:nth-of-type(3) > div.input-item > input.ltr.green
+   - input / text | -کد امنیتی را وارد نمایید- | #option_captcha_input
+   - button / button | ثبت اطلاعات | div.ca-container > div.container > div.client-area-container > div.client-area-context > div > div.max-w-250:nth-of-type(7) > button.btn.ripple
+   - button /  | X | div.container > div.client-area-container > div.client-area-context > div > div.snackbar-wrapper.top:nth-of-type(8) > div.action-button-container:nth-of-type(2) > button
+   - a /  | قوانین و مقررات | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2) > a
+   - a /  | سوالات متداول | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3) > a
+   - a /  | ارتباط با ما | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(4) > a
+   - a /  | ثبت شکایت | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(5) > a
+   - a /  | راهنمای خرید اینترنتی | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(2) > a
+   - a /  | وب سایت گروه خودرو سازی سایپا | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(3) > li:nth-of-type(2) > a
+   - a /  | ارتباط با درگاه های بانکی | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(3) > li:nth-of-type(3) > a
+   - a /  | پشتیبانی وب سایت : 54945-021 | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(4) > li:nth-of-type(2) > a
+   - a /  | واحد ارتباط با مشتریان سایپا : 096550 | footer > div.menu-items:nth-of-type(1) > div.flex.flex-row > div.links:nth-of-type(2) > ul:nth-of-type(4) > li:nth-of-type(3) > a
+   - a /  |  | div > div.ca-container > footer > div.description:nth-of-type(2) > div.container.bottomFooter > div.w-20:nth-of-type(1) > a
+   - a /  |  | div.ca-container > footer > div.description:nth-of-type(2) > div.container.bottomFooter > div.w-20:nth-of-type(3) > div > a
+2. سامانه فروش گروه بهمن | https://sale.bahman.ir/signup-natural
+   کنترل‌ها: 18 | فرم‌های استاندارد: 1 | فرم‌های سفارشی: 0 | فرم‌های تخمینی: 0
+   فرم: html_form | body > div > div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex-1:nth-of-type(2) > form.space-y-6 | فیلد: 10 | دکمه ارسال: 1
+   - button /  | بازگشت | html > body > div > div.w-full.min-h-dvh > button.absolute.top-4
+   - input / text | نام | #_r_2_
+   - input / text | نام خانوادگی | #_r_3_
+   - input / tel | کد ملی | #_r_4_
+   - input / text | شماره موبایل | #_r_5_
+   - input / tel | شماره شناسنامه | #_r_6_
+   - input / tel | سریال شناسنامه | #_r_7_
+   - input / password | رمز عبور | #_r_8_
+   - button / button | نمایش رمز عبور | div.flex-1:nth-of-type(2) > form.space-y-6 > div.grid.grid-cols-1:nth-of-type(1) > div.flex.flex-col:nth-of-type(7) > div.relative.border > div.flex.justify-between > button.absolute.left-2
+   - input / password | تکرار رمز عبور | #_r_9_
+   - button / button | نمایش رمز عبور | div.flex-1:nth-of-type(2) > form.space-y-6 > div.grid.grid-cols-1:nth-of-type(1) > div.flex.flex-col:nth-of-type(8) > div.relative.border > div.flex.justify-between > button.absolute.left-2
+   - input / email | ایمیل | #_r_a_
+   - input /  |  | div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex-1:nth-of-type(2) > form.space-y-6 > div.flex.gap-3:nth-of-type(2) > div.relative.flex-1 > input.peer.w-full
+   - button / button |  | div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex-1:nth-of-type(2) > form.space-y-6 > div.flex.gap-3:nth-of-type(2) > button.flex.self-end
+   - button / submit | ثبت نام | div > div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex-1:nth-of-type(2) > form.space-y-6 > button.inline-flex.items-center
+   - a /  | ورود | div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex-1:nth-of-type(2) > form.space-y-6 > div.text-center.text-sm:nth-of-type(3) > a.text-primary.mr-1
+   - a /  |  | body > div > div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flexCenter.pt-4:nth-of-type(3) > a
+   - button /  | دانلود راهنمای سایت | body > div > div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex.justify-between:nth-of-type(4) > button.text-primary.flexBetween
+
+یادداشت‌ها:
+
+رویدادها:
+1. click | https://saipa.iranecar.com/ca/profile | تایید
+2. click | https://saipa.iranecar.com/ca/profile | تایید
+3. submit_attempt | https://sale.bahman.ir/signup-natural | ثبت نام
+4. form_submit | https://sale.bahman.ir/signup-natural | ثبت نام
+
+جزئیات منوها و رابط پویا:
+
+تلاش‌های ارسال فرم:
+- submit_attempt | ثبت نام | html_form | body > div > div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex-1:nth-of-type(2) > form.space-y-6
+- form_submit | ثبت نام | html_form | body > div > div.w-full.min-h-dvh > div.w-full.lg\:w-1\/2:nth-of-type(1) > div.w-full.max-w-105 > div.flex-1:nth-of-type(2) > form.space-y-6
